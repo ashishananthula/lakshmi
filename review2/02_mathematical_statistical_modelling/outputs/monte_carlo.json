@@ -1,0 +1,20 @@
+{
+  "paths": 10000,
+  "horizon_days": 252,
+  "method": "bootstrap of daily platform returns (iid)",
+  "annual_return_pct": {
+    "p5": 64.4,
+    "p25": 85.4,
+    "p50": 101.5,
+    "p75": 119.1,
+    "p95": 148.1
+  },
+  "max_drawdown_pct": {
+    "p5": -7.14,
+    "p50": -4.18,
+    "p95": -2.46
+  },
+  "prob_loss_year": 0.0,
+  "caveat": "iid resampling ignores volatility clustering; past backtest returns do not guarantee future results",
+  "student_t_nu": 5.91
+}

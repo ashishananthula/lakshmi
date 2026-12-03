@@ -1,0 +1,10 @@
+paper_exact stocks with signals: 47 signal days: 58 trades: 54
+strict_no_lookahead stocks with signals: 45 signal days: 53 trades: 51
+paper_exact_stop5 stocks with signals: 47 signal days: 58 trades: 54
+tech_only_rsi_ma stocks with signals: 477 signal days: 2665 trades: 1545
+                     total_return   cagr  sharpe  max_drawdown  ann_vol  trades  win_rate  profit_factor  avg_net_bps  avg_hold_days  open_losers_at_end  active_day_share
+paper_exact                -0.098 -0.105  -0.212         0.202    0.305    54.0     0.833          0.838      -29.924         14.241                 5.0             0.996
+strict_no_lookahead         0.219  0.235   1.045         0.178    0.227    51.0     0.863          1.779       60.422          9.686                 3.0             0.839
+paper_exact_stop5          -0.196 -0.207  -1.030         0.214    0.205    54.0     0.685          0.767      -36.607          3.593                 0.0             0.513
+tech_only_rsi_ma           -0.094 -0.100  -0.495         0.156    0.180  1545.0     0.812          0.839      -23.225         11.466               114.0             0.996
+buy_and_hold_ew            -0.004 -0.005   0.061         0.140    0.175     NaN       NaN            NaN          NaN            NaN                 NaN               NaN

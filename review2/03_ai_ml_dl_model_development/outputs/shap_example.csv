@@ -1,0 +1,13 @@
+feature,value,contribution,group
+peak2d,0.169573,0.002549,Price & volatility
+rk_giveback,0.989899,0.002371,Price & volatility
+r2,0.123496,-0.00224,Price & volatility
+run5,0.158344,0.001581,Price & volatility
+rk_peak,0.945455,0.001166,Price & volatility
+giveback,0.074398,-0.001121,Price & volatility
+clv,0.017241,0.00108,Price & volatility
+range,0.075754,-0.000739,Price & volatility
+rk_range,0.957576,0.000715,Price & volatility
+dip,-0.029677,-0.000692,Price & volatility
+give_s,1.994497,0.000632,Price & volatility
+d_vol_rel,1.298924,0.00053,Delivery & volume

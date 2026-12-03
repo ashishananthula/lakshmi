@@ -1,0 +1,6 @@
+{
+  "rows": 5999,
+  "max_abs_additivity_error": 9.8879238130678e-17,
+  "bias": 0.0006379283513509063,
+  "meaning": "prediction = bias + sum of feature contributions (exact TreeSHAP for tree ensembles)"
+}

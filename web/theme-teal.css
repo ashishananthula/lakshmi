@@ -1,0 +1,181 @@
+/* Lakshmi "teal glass" theme - loaded only when the server runs with ASTRA_THEME=teal (see server/app.py).
+   Dark mode: black-teal gradient + frosted glass. Light mode: white + frosted glass. Hover colour: blackish teal. */
+body.teal{
+  /* obsidian + neon-teal glass palette (user spec): canvas #496A6A, shell #090C0C, cards rgba(22,27,29,.6), accent #2AD1C9, danger #DC2626 - black-dominant, no purple */
+  --canvas:#0d1414; --bg:#090C0C; --solid:#101415; --panel:rgba(22,27,29,.6); --panel2:rgba(255,255,255,.055); --line:rgba(255,255,255,.08);
+  --text:#f2f6f6; --muted:#94a1a1; --teal:#2AD1C9; --teal2:#17a8a1; --blue:#5cc8d6; --amber:#e8a33d; --red:#DC2626; --green:#22c55e; --violet:#8aa0b8;
+  --hover:#0c2224; --hover-text:#effffe; --hover-muted:#9fd3cf; --r:16px;
+  --glow:0 0 15px rgba(42,209,201,.2); --inset:inset 0 1px 0 0 rgba(255,255,255,.12);
+  --ch-text:#a7b3b3; --ch-grid:rgba(255,255,255,.06); --ch-bg:#0c1112; --ch-strong:#f2f6f6; --ch-soft:#161b1d;
+  --tint-g:rgba(34,197,94,.15); --tint-r:rgba(220,38,38,.18); --tint-a:rgba(232,163,61,.16); --tint-b:rgba(42,209,201,.13); --tint-n:rgba(255,255,255,.055);
+  background:#090C0C; color:var(--text);
+}
+body.teal[data-mode=light]{
+  --bg:#f6fbfa; --solid:#ffffff; --panel:rgba(255,255,255,.66); --panel2:rgba(255,255,255,.9); --line:rgba(13,80,76,.14);
+  --text:#0a1f1d; --muted:#587471; --teal:#0d9488; --teal2:#0f766e; --blue:#0284c7; --amber:#b45309; --red:#dc2626; --green:#16a34a; --violet:#64748b;
+  --glow:0 0 0 1px rgba(13,148,136,.14),0 14px 40px rgba(13,80,76,.10); --inset:inset 0 1px 0 rgba(255,255,255,.9);
+  --ch-text:#48625f; --ch-grid:rgba(13,80,76,.09); --ch-bg:#ffffff; --ch-strong:#0a1f1d; --ch-soft:#eef7f5;
+  --tint-g:#dcfce7; --tint-r:#fee2e2; --tint-a:#fef3c7; --tint-b:#d9f5f0; --tint-n:#eef4f3;
+  background:radial-gradient(1000px 560px at 0% -6%,#cdf3ec 0%,transparent 60%),radial-gradient(900px 520px at 104% 0%,#dff7f2 0%,transparent 58%),
+    radial-gradient(900px 600px at 50% 118%,#e3f6f2 0%,transparent 60%),#ffffff fixed;
+}
+body.teal, body.teal html{background-attachment:fixed}
+body.teal *{scrollbar-color:rgba(45,212,191,.35) transparent}
+body.teal ::-webkit-scrollbar-thumb{background:rgba(45,212,191,.3);border:2px solid transparent;background-clip:padding-box}
+body.teal ::selection{background:rgba(45,212,191,.35)}
+
+/* ---- glass surfaces ---- */
+body.teal .card, body.teal .login-card, body.teal .modal-card, body.teal #ow, body.teal #aip, body.teal .ddm, body.teal .indpop, body.teal .lvres, body.teal #wl-res,
+body.teal .aistrip, body.teal .mega-panel{
+  background:var(--panel); border:1px solid var(--line); -webkit-backdrop-filter:blur(22px) saturate(150%); backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:var(--inset),0 12px 40px rgba(0,0,0,.28); color:var(--text)}
+body.teal[data-mode=light] .card, body.teal[data-mode=light] .login-card, body.teal[data-mode=light] .modal-card, body.teal[data-mode=light] #ow, body.teal[data-mode=light] #aip,
+body.teal[data-mode=light] .aistrip{box-shadow:var(--inset),0 10px 34px rgba(13,80,76,.09)}
+body.teal .ddm, body.teal .indpop, body.teal .lvres, body.teal #wl-res, body.teal .mega-panel, body.teal #aip, body.teal #ow, body.teal .modal-card{background:color-mix(in srgb,var(--solid) 88%,transparent)}
+body.teal .card{transition:border-color .2s, box-shadow .2s, transform .2s}
+body.teal .card:hover{border-color:color-mix(in srgb,var(--teal) 45%,transparent);box-shadow:var(--inset),var(--glow)}
+body.teal .card h3{color:var(--muted)}
+body.teal .kpi.hl, body.teal .ai-hero, body.teal .ai-review, body.teal .chartcard{
+  background:linear-gradient(140deg,color-mix(in srgb,var(--teal) 8%,transparent),var(--panel) 45%)}
+body.teal .kpi .v{color:var(--text)}
+body.teal #top, body.teal.broker #top{background:color-mix(in srgb,var(--solid) 62%,transparent);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);box-shadow:none}
+body.teal #wl{background:color-mix(in srgb,var(--solid) 55%,transparent);border-right:1px solid var(--line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+body.teal #view, body.teal main, body.teal #body{background:transparent}
+body.teal #login{background:radial-gradient(circle at 28% 18%,color-mix(in srgb,var(--teal) 30%,transparent),transparent 55%),var(--bg)}
+body.teal #lock{background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body.teal #modal{background:rgba(0,0,0,.45)}
+body.teal .crumbbar #crumb, body.teal .bname, body.teal .ai-verdict, body.teal .ais-h{color:var(--text)}
+body.teal .bsub, body.teal .navh, body.teal table th, body.teal h4.sub, body.teal .aip-b h4, body.teal .indg, body.teal .ais-x, body.teal .lg, body.teal .cstage code, body.teal .svc code{color:var(--muted)}
+body.teal img.logo{background:#fbeee2;border-color:var(--line)}
+
+/* ---- inputs & buttons ---- */
+body.teal select, body.teal input[type=text], body.teal input[type=password], body.teal input[type=number], body.teal input[type=date], body.teal textarea, body.teal .login-card input{
+  background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+body.teal select option{background:var(--solid);color:var(--text)}
+body.teal select:focus, body.teal input:focus, body.teal textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal) 25%,transparent)}
+body.teal input::placeholder{color:var(--muted)}
+body.teal input[type=range]{accent-color:var(--teal)} body.teal input[type=checkbox]{accent-color:var(--teal)}
+body.teal .btn, body.teal .gbtn, body.teal .pill, body.teal .chip{background:var(--panel2);color:var(--text);border:1px solid var(--line);transition:background .15s,color .15s,border-color .15s}
+body.teal .btn.pri, body.teal #ow-go, body.teal .b-buy, body.teal .simt i, body.teal .sig-buy, body.teal .ch-tools button.on{
+  background:linear-gradient(135deg,#14b8a6,#0f766e);color:#fff;border-color:transparent;box-shadow:0 6px 20px rgba(20,184,166,.28)}
+body.teal .b-sell, body.teal #ow.sell #ow-go{background:#e5484d;color:#fff}
+body.teal .ow-h{background:linear-gradient(135deg,#0f766e,#0b3b39)} body.teal #ow.sell .ow-h{background:linear-gradient(135deg,#c2373c,#7f1d1d)}
+body.teal .ai-btn{background:linear-gradient(135deg,#0d9488,#0b3b39)!important;box-shadow:0 4px 16px rgba(20,184,166,.3)}
+body.teal .ai-dot, body.teal .sugg b, body.teal .ais-l{color:var(--teal)}
+body.teal .b-ic, body.teal .tag, body.teal .st, body.teal .sig-hold, body.teal .stage .dot, body.teal .bar, body.teal .feed div, body.teal .ow-est, body.teal .aip-kpis div, body.teal .params div,
+body.teal .simsec, body.teal .secbox, body.teal .pills div, body.teal .ais-c, body.teal .ch-tools, body.teal .rg-sideways, body.teal .step, body.teal .ai-say{
+  background:var(--tint-n);color:var(--text);border-color:var(--line)}
+body.teal .switch span{background:color-mix(in srgb,var(--muted) 45%,transparent)}
+body.teal .switch input:checked + span{background:var(--teal2)}
+body.teal .ch-tools button{color:var(--text)}
+body.teal .lwc{border-color:var(--line)}
+body.teal .callout{background:var(--tint-b);color:var(--text);border-left-color:var(--teal)}
+body.teal .callout.bad, body.teal #banner.bad{background:var(--tint-r);color:var(--red)}
+body.teal #banner.warn{background:var(--tint-a);color:var(--amber)}
+body.teal .badge.g, body.teal .ac-g, body.teal .rg-bull, body.teal .kept, body.teal .ais-good .ais-t i, body.teal [class*="st-pass"], body.teal .st-filled, body.teal .st-ok, body.teal .st-active, body.teal .st-up, body.teal .st-approve{background:var(--tint-g);color:var(--green)}
+body.teal .badge.r, body.teal .ac-r, body.teal .rg-bear, body.teal .rej, body.teal .st-fail, body.teal .st-reject, body.teal .st-rejected{background:var(--tint-r);color:var(--red)}
+body.teal .badge.a, body.teal .ac-a, body.teal .rg-high, body.teal .res, body.teal .sig-watch, body.teal .ais-warn .ais-t i, body.teal .st-warn, body.teal .st-degraded{background:var(--tint-a);color:var(--amber)}
+body.teal .badge.b, body.teal .ac-b, body.teal .sn, body.teal .cnt, body.teal .ais-t i, body.teal .st-info{background:var(--tint-b);color:var(--teal)}
+body.teal .ais-c{border-left:4px solid var(--teal)} body.teal .ais-warn{border-left-color:var(--amber)} body.teal .ais-good{border-left-color:var(--green)}
+body.teal .aip-h{background:linear-gradient(135deg,color-mix(in srgb,var(--teal) 22%,transparent),transparent)}
+body.teal .mtr-b i{background:var(--text);box-shadow:0 0 0 2px var(--solid)}
+body.teal .slogo{background:color-mix(in srgb,var(--c) 22%,var(--solid));border-color:color-mix(in srgb,var(--c) 40%,transparent);color:color-mix(in srgb,var(--c) 70%,var(--text))}
+body.teal td, body.teal .wr, body.teal .wrow, body.teal .mini, body.teal .tprow, body.teal .cand, body.teal .pnlrow, body.teal .shk{border-color:var(--line)}
+body.teal .loader:before{border-color:color-mix(in srgb,var(--teal) 30%,transparent);border-top-color:var(--teal)}
+body.teal #toast{background:var(--hover);color:var(--hover-text);border:1px solid color-mix(in srgb,var(--teal) 40%,transparent)}
+body.teal .seg{border-color:var(--line)} body.teal .tabs{border-color:var(--line)}
+body.teal .seg button, body.teal .tabs button, body.teal .wl-tabs button{color:var(--muted)}
+body.teal .seg button.on, body.teal .tabs button.on, body.teal .wl-tabs button.on{background:var(--tint-b);color:var(--teal);box-shadow:inset 0 -2px 0 var(--teal)}
+body.teal .abar i:last-child{background:var(--tint-n)!important;color:var(--text)!important}
+body.teal .pill.ok{color:var(--green)} body.teal .pill.warn{color:var(--amber)}
+body.teal .stage.on{border-color:color-mix(in srgb,var(--teal) 50%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--teal) 22%,transparent)}
+body.teal .logo:not(img), body.teal .avatar{background:linear-gradient(135deg,#14b8a6,#0b3b39);color:#fff;box-shadow:0 4px 16px rgba(20,184,166,.3)}
+
+/* ---- hover = blackish teal ---- */
+body.teal.broker #nav > a:hover, body.teal .ddb:hover, body.teal .mega-btn:hover, body.teal .mega.open .mega-btn, body.teal .ddm a:hover, body.teal .ddm button:hover, body.teal .mega-panel a:hover,
+body.teal .btn:hover, body.teal .gbtn:hover, body.teal .seg button:hover, body.teal .tabs button:hover, body.teal .wl-tabs button:hover, body.teal .ch-tools button:hover, body.teal .b-ic:hover,
+body.teal .indrow:hover, body.teal .mode-btn:hover, body.teal .chip:hover{
+  background:var(--hover)!important;color:var(--hover-text)!important;border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
+body.teal .wrow:hover, body.teal .wrow.sel, body.teal .wr:hover, body.teal .wr.sel, body.teal .lvres .wr:hover, body.teal .lvres .wr.sel, body.teal .mini:hover, body.teal .tprow:hover,
+body.teal tr:hover td, body.teal .cand:hover, body.teal .step:hover{background:var(--hover);color:var(--hover-text)}
+body.teal .wrow:hover .muted, body.teal .wrow.sel .muted, body.teal .wr:hover .muted, body.teal .wr:hover .co, body.teal .mini:hover .muted, body.teal .tprow:hover .muted, body.teal .tprow:hover small,
+body.teal tr:hover td .muted, body.teal tr:hover td small, body.teal .wr:hover small, body.teal .mini:hover small, body.teal .cand:hover small{color:var(--hover-muted)}
+body.teal tr:hover td code{color:var(--hover-text)}
+body.teal .wrow .act{background:var(--hover)}
+body.teal.broker #nav > a{color:var(--muted);border-radius:10px;transition:background .15s,color .15s}
+body.teal.broker #nav > a.on{color:var(--teal);box-shadow:inset 0 -2px 0 var(--teal)}
+body.teal .btn.pri:hover, body.teal #ow-go:hover{filter:brightness(1.1);background:linear-gradient(135deg,#0f766e,#0b3b39)!important}
+body.teal .btn.kill, body.teal .btn.kill:hover{background:#dc2626!important;color:#fff!important;border-color:#ef4444}
+
+/* ---- mega menu (top control panel) ---- */
+.mega{position:relative;display:flex;align-items:center}
+.mega-btn{background:none;border:none;color:var(--muted);font:inherit;font-weight:600;padding:8px 12px;border-radius:10px;cursor:pointer}
+.mega-panel{position:absolute;top:calc(100% + 10px);left:-40px;width:560px;border-radius:18px;padding:0;z-index:60;overflow:hidden;display:none}
+.mega.open .mega-panel{display:block}
+.mega-panel:before{content:"";position:absolute;top:-12px;left:0;right:0;height:12px}
+.mega-tabs{display:grid;grid-template-columns:1fr 1fr;background:color-mix(in srgb,var(--muted) 16%,transparent)}
+.mega-tabs button{padding:13px;border:none;background:none;color:var(--muted);font:inherit;font-weight:700;cursor:pointer;border-radius:14px 14px 0 0}
+.mega-tabs button.on{background:var(--solid);color:var(--text)}
+.mega-body{display:none;grid-template-columns:1fr 1fr;gap:2px 18px;padding:14px 16px 16px;background:var(--solid)}
+.mega-body.on{display:grid}
+.mega-body a{padding:9px 12px;border-radius:10px;color:var(--text);display:flex;gap:10px;align-items:center;transition:background .15s,color .15s}
+.mega-body a.on{color:var(--teal)}
+.mode-btn{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer;font-size:16px;display:grid;place-items:center;transition:background .15s,color .15s}
+body.teal .idx{color:var(--text)}
+
+/* ---- dark mode: obsidian shell on a #496A6A canvas, neon-teal glass ---- */
+body.teal[data-mode=dark]{background:var(--canvas);padding:12px}
+body.teal[data-mode=dark] #top, body.teal[data-mode=dark].broker #top{background:#090C0C;border:1px solid rgba(255,255,255,.08);border-bottom-color:rgba(255,255,255,.06);border-radius:22px 22px 0 0;
+  -webkit-backdrop-filter:none;backdrop-filter:none;background-image:radial-gradient(360px 110px at 0% 0%,rgba(13,46,48,.55) 0%,transparent 70%)}
+body.teal[data-mode=dark] #body{background:#090C0C;border:1px solid rgba(255,255,255,.08);border-top:none;border-radius:0 0 22px 22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+body.teal[data-mode=dark] #wl{background:radial-gradient(110% 38% at 0% 0%,rgba(13,46,48,.75) 0%,#0a1112 55%,#090C0C 100%);border-right:1px solid rgba(255,255,255,.06);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.teal[data-mode=dark] .card, body.teal[data-mode=dark] .login-card, body.teal[data-mode=dark] .aistrip{
+  background:rgba(15,18,19,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.08);border-radius:16px;
+  box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12),0 10px 30px rgba(0,0,0,.3)}
+body.teal[data-mode=dark] .card:hover{border-color:rgba(42,209,201,.5);box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12),0 0 15px rgba(42,209,201,.2)}
+body.teal[data-mode=dark] .kpi{background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:26px 26px;background-position:right bottom}
+body.teal[data-mode=dark] .kpi.hl, body.teal[data-mode=dark] .chartcard, body.teal[data-mode=dark] .ai-hero, body.teal[data-mode=dark] .aistrip{
+  background:radial-gradient(90% 90% at 70% 0%,rgba(42,209,201,.10) 0%,rgba(13,46,48,.28) 38%,rgba(14,18,19,.85) 100%);border-color:rgba(42,209,201,.28);
+  box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12),0 10px 30px rgba(0,0,0,.4)}
+/* spotlight sub-cards (rows of three): faint teal, then two silver - no purple */
+body.teal[data-mode=dark] .g3 > .card:nth-child(3n+1){background:radial-gradient(70% 80% at 50% 120%,rgba(13,148,136,.28) 0%,transparent 70%),rgba(15,18,19,.78)}
+body.teal[data-mode=dark] .g3 > .card:nth-child(3n+2), body.teal[data-mode=dark] .g3 > .card:nth-child(3n){background:radial-gradient(70% 80% at 50% 120%,rgba(255,255,255,.09) 0%,transparent 70%),rgba(15,18,19,.78)}
+body.teal[data-mode=dark] .ai-review{background:rgba(15,18,19,.78)}
+/* buttons, pills, inputs */
+body.teal[data-mode=dark] .btn, body.teal[data-mode=dark] .gbtn, body.teal[data-mode=dark] .mode-btn, body.teal[data-mode=dark] .b-ic, body.teal[data-mode=dark] .ch-tools,
+body.teal[data-mode=dark] select, body.teal[data-mode=dark] input[type=text], body.teal[data-mode=dark] input[type=password], body.teal[data-mode=dark] input[type=number], body.teal[data-mode=dark] input[type=date]{
+  background:rgba(22,27,29,.6);border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12);border-radius:16px}
+body.teal[data-mode=dark] .ch-tools button{border-radius:12px;box-shadow:none;border:none;background:none}
+body.teal[data-mode=dark] .pill, body.teal[data-mode=dark] .tag, body.teal[data-mode=dark] .badge, body.teal[data-mode=dark] .chip, body.teal[data-mode=dark] .achip, body.teal[data-mode=dark] .st, body.teal[data-mode=dark] #wl-q, body.teal[data-mode=dark] .lvq input{
+  border-radius:9999px}
+body.teal[data-mode=dark] .pill, body.teal[data-mode=dark] .tag{background:rgba(22,27,29,.6);border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12)}
+/* active states: teal border + glow; timeframe / segmented pills solid teal */
+body.teal[data-mode=dark].broker #nav > a.on, body.teal[data-mode=dark] .tabs button.on, body.teal[data-mode=dark] .wl-tabs button.on, body.teal[data-mode=dark] .mega-body a.on,
+body.teal[data-mode=dark] .wrow.sel, body.teal[data-mode=dark] .sig.on, body.teal[data-mode=dark] .stage.on{
+  background:rgba(42,209,201,.10);color:#f2f6f6;border:1px solid rgba(42,209,201,.45);box-shadow:0 0 12px rgba(42,209,201,.12);border-radius:12px}
+body.teal[data-mode=dark] .seg{border-radius:9999px;padding:3px;gap:2px;background:rgba(22,27,29,.6)}
+body.teal[data-mode=dark] .seg button{border-radius:9999px}
+body.teal[data-mode=dark] .seg button.on, body.teal[data-mode=dark] .ch-tools button.on{background:#2AD1C9!important;color:#062423!important;box-shadow:0 0 15px rgba(42,209,201,.35)}
+body.teal[data-mode=dark] .btn.pri, body.teal[data-mode=dark] #ow-go, body.teal[data-mode=dark] .b-buy, body.teal[data-mode=dark] .simt i, body.teal[data-mode=dark] .sig-buy{
+  background:#2AD1C9;color:#062423;border:1px solid rgba(42,209,201,.5);box-shadow:0 0 15px rgba(42,209,201,.3)}
+body.teal[data-mode=dark] .btn.pri:hover, body.teal[data-mode=dark] #ow-go:hover{background:#22b8b1!important;color:#062423!important;filter:none}
+body.teal[data-mode=dark] .ai-btn{background:#0c1516!important;border:1px solid rgba(42,209,201,.5)!important;box-shadow:0 0 15px rgba(42,209,201,.2)!important;color:#effffe!important}
+body.teal[data-mode=dark] .b-sell, body.teal[data-mode=dark] #ow.sell #ow-go, body.teal[data-mode=dark] .btn.kill{background:#DC2626!important;color:#fff!important}
+body.teal[data-mode=dark] .ow-h{background:linear-gradient(135deg,#17a8a1,#0D2E30)}
+body.teal[data-mode=dark] select:focus, body.teal[data-mode=dark] input:focus{border-color:rgba(42,209,201,.5);box-shadow:0 0 15px rgba(42,209,201,.2)}
+/* progress tracks: diagonal hatch */
+body.teal[data-mode=dark] .bar{background:repeating-linear-gradient(135deg,rgba(255,255,255,.12) 0 2px,rgba(255,255,255,.04) 2px 6px);border-radius:9999px}
+body.teal[data-mode=dark] .mtr-b{background:linear-gradient(90deg,rgba(42,209,201,.85),rgba(232,163,61,.85) 55%,#DC2626)}
+body.teal[data-mode=dark] .mega-tabs{background:#161b1d} body.teal[data-mode=dark] .mega-tabs button.on, body.teal[data-mode=dark] .mega-body{background:#0c1011}
+body.teal[data-mode=dark] .mega-panel, body.teal[data-mode=dark] .ddm, body.teal[data-mode=dark] .indpop, body.teal[data-mode=dark] .lvres, body.teal[data-mode=dark] #wl-res{border-radius:16px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.55)}
+body.teal[data-mode=dark] .switch input:checked + span{background:#2AD1C9}
+body.teal[data-mode=dark] .logo:not(img), body.teal[data-mode=dark] .avatar{background:linear-gradient(135deg,#2AD1C9,#0D2E30);color:#062423}
+body.teal[data-mode=dark] #lock, body.teal[data-mode=dark] #login{background:radial-gradient(700px 420px at 0% 0%,rgba(13,46,48,.6) 0%,transparent 60%),#090C0C}
+
+/* ---- brand wordmark ---- */
+body.teal .brand .bname{background:linear-gradient(90deg,#0f766e,#0d9488 55%,#b08a3e);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.teal[data-mode=dark] .brand .bname{background:linear-gradient(90deg,#f6e7c4,#e3c98f 45%,#2AD1C9);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 22px rgba(42,209,201,.18)}
+body.teal.broker #top img.logo{box-shadow:0 0 0 2px rgba(42,209,201,.45),0 0 18px rgba(42,209,201,.25)}
+
+body.teal .brand .bname{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#0a1f1d;text-shadow:none}
+body.teal[data-mode=dark] .brand .bname{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffffff;text-shadow:none}

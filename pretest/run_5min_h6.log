@@ -1,0 +1,67 @@
+﻿00:14:48 loaded RELIANCE: 92,522 bars 2021-10-29 -> 2026-10-29
+00:14:49 loaded HDFCBANK: 92,526 bars 2021-10-29 -> 2026-10-29
+00:14:51 loaded ICICIBANK: 92,526 bars 2021-10-29 -> 2026-10-29
+00:14:53 loaded INFY: 92,526 bars 2021-10-29 -> 2026-10-29
+00:14:55 loaded TCS: 92,527 bars 2021-10-29 -> 2026-10-29
+00:14:57 loaded SBIN: 92,527 bars 2021-10-29 -> 2026-10-29
+00:14:58 loaded AXISBANK: 92,528 bars 2021-10-29 -> 2026-10-29
+00:15:00 loaded KOTAKBANK: 92,528 bars 2021-10-29 -> 2026-10-29
+00:15:02 loaded LT: 92,528 bars 2021-10-29 -> 2026-10-29
+00:15:04 loaded BHARTIARTL: 92,528 bars 2021-10-29 -> 2026-10-29
+00:15:06 dataset rows: 918,516  valid entries: 857,286  label dist: {0: 0.567, -1: 0.223, 1: 0.21}
+00:15:15 fold 2023-01-01: JM bad-regime share 0.45, avg regime length 104 bars; HMM bad share 0.41
+00:15:42 fold 2023-01-01 done: test rows 171,495
+00:15:56 fold 2024-01-01: JM bad-regime share 0.30, avg regime length 128 bars; HMM bad share 0.45
+00:16:35 fold 2024-01-01 done: test rows 172,600
+00:16:53 fold 2025-01-01: JM bad-regime share 0.25, avg regime length 130 bars; HMM bad share 0.44
+00:17:42 fold 2025-01-01 done: test rows 173,720
+00:18:07 fold 2026-01-01: JM bad-regime share 0.24, avg regime length 126 bars; HMM bad share 0.43
+00:18:57 fold 2026-01-01 done: test rows 142,800
+                 days  total_return    cagr  ann_vol   sharpe  max_drawdown  calmar  net_profit_rs   trades  trades_per_day  win_rate  profit_factor  avg_net_bps  avg_gross_bps
+primary         946.0       -0.9621 -0.5817   0.0377 -23.0453        0.9617 -0.6048   -962054.4192  59684.0         63.0909    0.4599         0.5917      -5.4676         0.5324
+meta            946.0       -0.2426 -0.0714   0.0128  -5.7888        0.2397 -0.2977   -242639.9802   5155.0          5.4493    0.4708         0.6718      -5.3845         0.6155
+meta_regimeJM   946.0       -0.1990 -0.0574   0.0107  -5.5292        0.1973 -0.2909   -199004.2915   5155.0          5.4493    0.4708         0.6718      -5.3845         0.6155
+meta_regimeHMM  946.0       -0.1965 -0.0566   0.0100  -5.8248        0.1948 -0.2906   -196460.0714   5155.0          5.4493    0.4708         0.6718      -5.3845         0.6155
+full            946.0       -0.2159 -0.0627   0.0112  -5.7544        0.2142 -0.2929   -215916.1442   5155.0          5.4493    0.4708         0.6718      -5.3845         0.6155
+buy_and_hold    946.0        0.3051  0.0735   0.1334   0.5986        0.1735  0.4236    305078.5406      NaN             NaN       NaN            NaN          NaN            NaN
+                 days  total_return    cagr  ann_vol  sharpe  max_drawdown  calmar  net_profit_rs   trades  trades_per_day  win_rate  profit_factor  avg_net_bps  avg_gross_bps
+0bps_per_side   946.0        0.2375  0.0584   0.0258  2.2160        0.0170  3.4416    237500.4249  28863.0         30.5106    0.5115         1.0579       0.6128         0.6128
+2bps_per_side   946.0       -0.2816 -0.0843   0.0151 -5.8249        0.2801 -0.3010   -281572.4453   9915.0         10.4810    0.4824         0.7551      -3.4717         0.5283
+3bps_per_side   946.0       -0.2159 -0.0627   0.0112 -5.7544        0.2142 -0.2929   -215916.1442   5155.0          5.4493    0.4708         0.6718      -5.3845         0.6155
+5bps_per_side   946.0       -0.1012 -0.0280   0.0058 -4.8596        0.0995 -0.2816   -101193.8068   1263.0          1.3351    0.4157         0.4841     -11.7857        -1.7857
+10bps_per_side  946.0       -0.0069 -0.0018   0.0011 -1.6858        0.0069 -0.2646     -6859.7310     54.0          0.0571    0.3333         0.4241     -35.2268       -15.2268
+{
+ "accuracy": 0.5884516700347403,
+ "macro_precision": 0.4647020391333454,
+ "macro_recall": 0.4282352286869701,
+ "macro_f1": 0.42247264910847004,
+ "per_class": {
+  "sell": {
+   "precision": 0.3754855553904608,
+   "recall": 0.24042159914103592,
+   "f1": 0.29314430597905344
+  },
+  "hold": {
+   "precision": 0.6553048364280274,
+   "recall": 0.8853693026140279,
+   "f1": 0.7531596348967405
+  },
+  "buy": {
+   "precision": 0.36331572558154795,
+   "recall": 0.15891478430584657,
+   "f1": 0.22111400644961612
+  }
+ },
+ "test_label_dist": {
+  "0": 0.566285960809246,
+  "-1": 0.22275304072720117,
+  "1": 0.2109609984635529
+ }
+}
+{
+ "single_signal_us_median": 188.14999999999998,
+ "single_signal_us_p99": 678.0669999999998,
+ "batch_throughput_rows_per_sec": 148240.97994398096,
+ "total_training_sec": 149.60541343688965
+}
+00:19:00 done in 254s

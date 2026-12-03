@@ -1,0 +1,8 @@
+model,family,size,settings,target
+LightGBM,ML · gradient boosting (leaf-wise),400,"lr 0.03, num_leaves 31, min_data_in_leaf 500, feature_fraction 0.8, bagging 0.8, lambda_l2 5, 400 rounds",net return after costs (regression)
+XGBoost,ML · gradient boosting (depth-wise),400,"400 trees, max_depth 5, lr 0.04, subsample 0.8, colsample 0.8, min_child_weight 50, hist",profitable after costs (binary)
+RandomForest,ML · bagging,200,"200 trees, max_depth 10, min_samples_leaf 200, max_samples 0.25, max_features 0.3",profitable after costs (binary)
+LogReg,ML · linear baseline,63,"median imputer -> standard scaler -> L2 logistic, C = 0.05",profitable after costs (binary)
+MLP,DL · feed-forward network (PyTorch),16385,"ReLU, dropout 0.2, Adam lr 1e-3, weight decay 1e-5, batch 2048, 8 epochs",net return after costs (MSE)
+LSTM,DL · recurrent network (PyTorch),12033,"dropout 0.2, Adam lr 1e-3, batch 2048, 6 epochs",net return after costs (MSE)
+DQN,RL · deep Q-network (PyTorch),388,"gamma 0.9, Adam lr 1e-3, 60 epochs, Kelly log-growth reward ln(1 + a*R)",exposure 25/50/75/100% of capital

@@ -1,0 +1,63 @@
+,gain,share_pct,group,rank
+y_gap,6.084,6.757,Price & volatility,1
+dip,4.508,5.006,Price & volatility,2
+d_per,4.419,4.908,Delivery & volume,3
+rk_yday,3.595,3.993,Price & volatility,4
+d_per_dev,3.264,3.625,Delivery & volume,5
+range,3.122,3.467,Price & volatility,6
+run5,3.034,3.369,Price & volatility,7
+hi20,2.92,3.243,Price & volatility,8
+giveback,2.749,3.053,Price & volatility,9
+q_age,2.621,2.911,Fundamentals,10
+r2,2.613,2.902,Price & volatility,11
+q_rev_yoy,2.417,2.684,Fundamentals,12
+peak,2.316,2.572,Price & volatility,13
+yday,2.315,2.571,Price & volatility,14
+peak2d,2.301,2.556,Price & volatility,15
+rk_range,2.3,2.554,Price & volatility,16
+sigma,2.265,2.515,Price & volatility,17
+rk_peak,2.241,2.489,Price & volatility,18
+e_days_since_res,2.236,2.483,Results calendar,19
+d_tsize_rel,1.97,2.188,Delivery & volume,20
+rk_giveback,1.951,2.167,Price & volatility,21
+q_profit_yoy,1.917,2.129,Fundamentals,22
+f_days_since_res,1.899,2.109,Corporate filings,23
+clv,1.838,2.041,Price & volatility,24
+rk_sigma,1.798,1.997,Price & volatility,25
+d_vol_rel,1.773,1.97,Delivery & volume,26
+d_trd_rel,1.513,1.68,Delivery & volume,27
+rk_clv,1.456,1.617,Price & volatility,28
+d_qty_rel,1.446,1.606,Delivery & volume,29
+y_intra,1.438,1.597,Price & volatility,30
+o_callshare,1.4,1.555,Derivatives (F&O),31
+yday_s,1.375,1.527,Price & volatility,32
+range_s,1.339,1.487,Price & volatility,33
+give_s,1.161,1.29,Price & volatility,34
+rk_y_intra,1.154,1.282,Price & volatility,35
+o_oi_rel,0.982,1.091,Derivatives (F&O),36
+o_optvol_rel,0.888,0.986,Derivatives (F&O),37
+o_pcr,0.888,0.986,Derivatives (F&O),38
+peak_s,0.866,0.962,Price & volatility,39
+o_fvol_rel,0.691,0.767,Derivatives (F&O),40
+o_oi_chg,0.671,0.745,Derivatives (F&O),41
+o_basis,0.518,0.575,Derivatives (F&O),42
+e_days_to_res,0.346,0.384,Results calendar,43
+f_mat_post,0.325,0.361,Corporate filings,44
+f_mat_pre,0.179,0.199,Corporate filings,45
+f_mat_5d,0.154,0.171,Corporate filings,46
+f_sent_all,0.136,0.151,Corporate filings,47
+b_any,0.121,0.135,Bulk & block deals,48
+f_mat_day,0.107,0.119,Corporate filings,49
+f_res_pre,0.079,0.088,Corporate filings,50
+f_query_any,0.05,0.055,Corporate filings,51
+f_pos_any,0.044,0.049,Corporate filings,52
+b_net_sign,0.043,0.047,Bulk & block deals,53
+b_n,0.043,0.047,Bulk & block deals,54
+f_res_day,0.035,0.039,Corporate filings,55
+b_block,0.035,0.039,Bulk & block deals,56
+f_neg_any,0.026,0.029,Corporate filings,57
+e_res_today,0.026,0.029,Results calendar,58
+f_res_post,0.023,0.025,Corporate filings,59
+q_loss,0.018,0.02,Fundamentals,60
+f_order_any,0.0,0.0,Corporate filings,61
+o_fo,0.0,0.0,Derivatives (F&O),62

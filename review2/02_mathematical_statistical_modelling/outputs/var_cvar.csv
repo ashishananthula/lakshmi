@@ -1,0 +1,3 @@
+confidence,historical_var_pct,historical_cvar_pct,normal_var_pct,normal_cvar_pct,student_t_var_pct,student_t_cvar_pct,cornish_fisher_var_pct
+0.95,-0.892,-1.407,-1.011,-1.339,-0.963,-1.454,-0.93
+0.99,-1.671,-2.264,-1.546,-1.812,-1.737,-2.307,-2.04

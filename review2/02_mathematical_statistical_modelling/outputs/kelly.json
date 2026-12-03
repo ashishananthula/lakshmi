@@ -1,0 +1,4 @@
+{
+  "kelly_fraction_full": 45.65,
+  "note": "f* far above 1 means the leverage cap (1x) binds; the DQN therefore chooses between 0.25 and 1.0 using regime and recent P&L"
+}

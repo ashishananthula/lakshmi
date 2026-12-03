@@ -1,0 +1,55 @@
+﻿00:48:01 headlines: 47,946, symbols: 477
+00:48:01 scoring 44,656 unique headlines with FinBERT ...
+python.exe : 
+At line:1 char:392
++ ... NG="utf-8"; & C:\Users\sreeu\venvs\astraquant\Scripts\python.exe finb ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 12/201 [00:00<00:01, 112.50it/s]
+Loading weights:  16%|█▌        | 32/201 [00:00<00:01, 160.24it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 876.89it/s]
+00:48:08   scored 0/44,656
+00:51:27   scored 6,400/44,656
+00:55:00   scored 12,800/44,656
+00:58:43   scored 19,200/44,656
+01:02:27   scored 25,600/44,656
+01:06:03   scored 32,000/44,656
+01:10:29   scored 38,400/44,656
+01:15:51 FinBERT done: pos 34.5%, neg 15.0%
+01:15:59 prices: 477 symbols, 266 trading days
+01:15:59 event study (all headlines):
+               n  oc_bps  oc_t  gap_bps  fwd5_bps
+bucket                                           
+strong neg  1272    5.98  0.69   -13.97     -3.31
+neg         1487   -5.58 -0.72     1.40    -26.61
+neutral     4174    6.56  1.54    14.24     -5.31
+pos         4689   -9.10 -2.19    26.35    -32.90
+strong pos  3630   -1.84 -0.37    38.97    -18.69
+                                  days  total_return    cagr  ann_vol  sharpe  max_drawdown  calmar  net_profit_rs  trades  trades_per_day  win_rate  profit_factor  avg_net_bps  avg_gross_bps   longs  shorts
+finbert_all_intraday             236.0       -0.1620 -0.1720   0.1262 -1.4324        0.2159 -0.7968   -162049.8710  4902.0         20.7712    0.4743         0.9212      -8.9152        -2.9152  3630.0  1272.0
+finbert_relevant_intraday        236.0       -0.1825 -0.1936   0.1545 -1.3156        0.2470 -0.7837   -182509.6574  3320.0         14.0678    0.4693         0.8964     -12.0690        -6.0690  2662.0   658.0
+finbert_relevant_longonly        236.0       -0.2506 -0.2651   0.1751 -1.6707        0.2941 -0.9013   -250569.1088  2662.0         11.2797    0.4545         0.8706     -15.2382        -9.2382  2662.0     0.0
+lexicon_relevant_intraday        236.0       -0.3563 -0.3753   0.1502 -3.0529        0.3742 -1.0030   -356321.7347  4609.0         19.5297    0.4628         0.8403     -18.7299       -12.7299  3788.0   821.0
+finbert_relevant_5day_swing      236.0       -0.1494 -0.1586   0.0651 -2.6206        0.1591 -0.9970   -149365.1197  3246.0         13.7542    0.4507         0.8320     -40.3609       -16.3609  2598.0   648.0
+finbert_relevant_intraday_0cost  236.0       -0.0663 -0.0706   0.1544 -0.3974        0.1750 -0.4035    -66284.6569  3320.0         14.0678    0.4759         0.9464      -6.0690        -6.0690  2662.0   658.0
+buy_and_hold_nifty500_ew         236.0       -0.0043 -0.0046   0.1749  0.0607        0.1398 -0.0331     -4333.9954     NaN             NaN       NaN            NaN          NaN            NaN     NaN     NaN
+{
+ "n": 3308,
+ "direction_accuracy": 0.47762998790810157,
+ "precision": 0.4624952883528081,
+ "recall": 0.8024852844996729,
+ "f1": 0.5868005738880918,
+ "spearman_fb_vs_oc": -0.015459660086771592,
+ "spearman_fb_vs_gap": 0.08457789398817979,
+ "spearman_lex_vs_oc": -0.01980894918638348
+}
+{
+ "headlines": 44656,
+ "batch_throughput_per_sec": 27.081581523525898,
+ "single_latency_ms_median": 76.36504999754834,
+ "single_latency_ms_p99": 103.40014700115717
+}
+01:16:00 done in 1679s

@@ -1,0 +1,36 @@
+RL year 2024: trained on 245 days, avg exposure 0.63, bad-regime share 0.87
+RL year 2025: trained on 491 days, avg exposure 0.86, bad-regime share 0.33
+RL year 2026: trained on 739 days, avg exposure 0.94, bad-regime share 0.35
+                            model  return_pct  cagr_pct  vol_pct  sharpe  sortino  max_dd_pct  win_days_pct  worst_day_pct   end_of_10k   trades  pick_win_pct  avg_trade_pct  profit_factor  avg_exposure
+              LightGBM alone (1x)    6,403.56    205.16    21.28    5.36    11.78        7.31         61.74          -4.02   650,356.44 7,265.00         60.40           0.47           1.60           NaN
+                   MLP alone (1x)    4,436.54    177.16    22.00    4.75    10.01        6.74         61.60          -4.97   453,654.22 7,276.00         60.51           0.43           1.50           NaN
+                  LSTM alone (1x)    3,295.53    156.51    21.77    4.44     9.42        8.38         59.34          -3.93   339,552.81 7,255.00         60.22           0.40           1.47           NaN
+        LightGBM + DL hybrid (1x)    4,315.47    175.16    21.11    4.91    10.34        8.80         61.19          -4.12   441,547.12 7,277.00         60.77           0.43           1.53           NaN
+   INTEGRATED: LightGBM + DL + RL    2,412.86    136.68    18.49    4.76     9.55        6.55         61.19          -4.12   251,286.14 7,277.00         60.77           0.43           1.53          0.85
+Model D v6 full rules (reference)   17,167.36    296.15    25.25    5.59    11.98        8.91         63.18          -4.87 1,726,736.40      NaN           NaN            NaN            NaN           NaN
+year                                2023   2024   2025   2026
+model                                                        
+INTEGRATED: LightGBM + DL + RL    120.11 102.50 170.57 108.36
+LSTM alone (1x)                    83.83 251.84 153.72 106.92
+LightGBM + DL hybrid (1x)         120.11 227.85 190.14 110.89
+LightGBM alone (1x)               157.52 255.25 228.99 116.08
+MLP alone (1x)                    118.33 259.94 185.47 102.22
+Model D v6 full rules (reference) 250.42 367.67 259.05 193.45
+ year  return_pct  cagr_pct  vol_pct  sharpe  sortino  max_dd_pct  win_days_pct  worst_day_pct  end_of_10k   trades  pick_win_pct  avg_trade_pct  profit_factor  avg_exposure
+ 2023      120.11    125.13    20.18    4.13    10.13        5.38         59.18          -2.50   22,011.40 1,932.00         58.59           0.34           1.44          1.00
+ 2024      102.50    106.01    15.93    4.62     7.08        5.75         64.20          -4.12   20,249.91 1,899.00         62.77           0.51           1.62          0.63
+ 2025      170.57    174.95    17.70    5.81    11.57        4.15         63.71          -2.59   27,057.49 1,895.00         62.74           0.46           1.58          0.86
+ 2026      108.36    147.64    20.17    4.60     9.98        6.55         56.93          -2.54   20,835.81 1,551.00         58.61           0.39           1.46          0.94
+ extra_bps_per_side  cagr_pct  sharpe  max_dd_pct  end_of_10k
+                  0    136.68    4.76        6.55  251,286.14
+                  5     91.96    3.63        7.70  114,754.15
+                 10     55.65    2.50       11.61   52,366.38
+                 20      2.28    0.21       34.26   10,881.06
+{
+ "accuracy": 0.522350051568863,
+ "precision": 0.542451224734028,
+ "recall": 0.5063333948226034,
+ "f1": 0.5237704005639805,
+ "roc_auc": 0.5318489347796834
+}
+pipeline latency per stock: 1272 us (LightGBM+MLP+LSTM+DQN); RL train 53s

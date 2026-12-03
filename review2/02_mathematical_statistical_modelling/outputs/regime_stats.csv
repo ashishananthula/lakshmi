@@ -1,0 +1,7 @@
+model,state,days,share_pct,ann_return_pct,ann_vol_pct,sharpe,switches,avg_spell_days
+jump_model,normal,593,62.6,17.97,14.11,1.27,16,59.2
+jump_model,stressed,355,37.4,34.45,20.56,1.68,16,59.2
+hmm,normal,431,45.5,33.15,10.6,3.13,34,27.9
+hmm,stressed,517,54.5,16.64,20.6,0.81,34,27.9
+ma200,normal,813,85.8,32.2,14.6,2.2,19,49.9
+ma200,stressed,135,14.2,-24.35,26.34,-0.92,19,49.9

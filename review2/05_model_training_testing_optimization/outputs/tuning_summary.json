@@ -1,0 +1,46 @@
+{
+  "grid_size": 18,
+  "best": {
+    "num_leaves": 31,
+    "min_data_in_leaf": 100,
+    "learning_rate": 0.03,
+    "val_rank_ic": 0.0546,
+    "val_top_decile_bps": 28.61,
+    "train_sec": 2.3,
+    "production": false,
+    "rank_by_ic": 1
+  },
+  "production": {
+    "num_leaves": 31,
+    "min_data_in_leaf": 500,
+    "learning_rate": 0.03,
+    "val_rank_ic": 0.0475,
+    "val_top_decile_bps": 26.07,
+    "train_sec": 2.7,
+    "production": true,
+    "rank_by_ic": 6
+  },
+  "production_rank_by_ic": 6,
+  "ic_range": [
+    0.0397,
+    0.0546
+  ],
+  "mean_ic_by_setting": {
+    "num_leaves": {
+      "15": 0.0484,
+      "31": 0.0473,
+      "63": 0.0434
+    },
+    "min_data_in_leaf": {
+      "100": 0.0492,
+      "500": 0.0453,
+      "2000": 0.0447
+    },
+    "learning_rate": {
+      "0.03": 0.048,
+      "0.06": 0.0448
+    }
+  },
+  "learning_curve_still_rising_at_400": false,
+  "runtime_sec": 139.5
+}

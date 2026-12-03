@@ -1,0 +1,17 @@
+07:13:11 loaded 495 stocks, 2021-10-29 -> 2026-10-29
+                      days total_return      cagr   ann_vol    sharpe max_drawdown    calmar   net_profit_rs annual_turnover_x
+mom20                  981      1.60679  0.279056  0.243819  1.132921     0.296483  0.941222  1606790.434735         10.069725
+mom20_ma200          981.0     1.406911  0.253112  0.218395  1.144048     0.249766  1.013396  1406911.474485         11.752294
+mom20_jm             981.0     0.735919  0.152207  0.190169  0.840584     0.267506  0.568986   735919.369315          8.811009
+mom10                981.0     1.547583   0.27153  0.280363  0.998805     0.374957  0.724164  1547583.160956         11.045872
+mom30                981.0     1.308142  0.239696  0.228012  1.057753     0.275893  0.868801  1308141.847079          9.453211
+nifty500_ew_buyhold  981.0     1.386806  0.250414  0.168526   1.41131     0.212719  1.177205  1386805.750768               NaN
+      mom20  mom20_ma200  mom20_jm  mom10  mom30  nifty500_ew_buyhold
+date                                                                 
+2022   -3.3         -3.3      -0.5   -4.1   -2.3                  1.6
+2023   97.3         92.3      39.8  109.0   80.3                 61.7
+2024   23.0         23.0      19.3   20.5   27.2                 36.5
+2025   -3.5         -5.3      -2.6  -14.9   -6.1                  6.7
+2026   15.1         11.1       7.5   23.8    9.8                 -0.1
+2026-10-01: CUPID, WELCORP, LAURUSLABS, RRKABEL, ATHERENERG, SANSERA, MTARTECH, CPPLUS, SONACOMS, DIVISLAB, TDPOWERSYS, ANANDRATHI, BHEL, FEDERALBNK, AZAD, AETHER, NEULANDLAB, CEMPRO, OFSS, RADICO
+07:13:14 test period 2022-11-16 -> 2026-10-29, done in 5s

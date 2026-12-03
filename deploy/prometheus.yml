@@ -1,0 +1,14 @@
+# Prometheus scrape config for the AstraQuant terminal (metrics are open on localhost only;
+# from another host, scrape with a bearer token of a security-admin user).
+global:
+  scrape_interval: 15s
+scrape_configs:
+  - job_name: astraquant
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["127.0.0.1:8600"]
+# Useful queries for a Grafana dashboard:
+#   histogram_quantile(0.95, sum by (le) (rate(astra_http_request_seconds_bucket[5m])))   API p95 latency
+#   sum(rate(astra_http_requests_total{status=~"5.."}[5m])) / sum(rate(astra_http_requests_total[5m]))   error rate
+#   astra_service_up                                                                     service health (1/0)
+#   astra_kill_switch_active, astra_data_quality_score, rate(astra_job_failures_total[1h])

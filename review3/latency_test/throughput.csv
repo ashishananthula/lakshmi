@@ -1,0 +1,5 @@
+model,rows,seconds,predictions_per_sec
+LightGBM,5999,0.0205,292205.1037
+MLP,5999,0.0072,838540.1379
+LSTM,5999,0.0493,121675.1786
+Hybrid score (all three + ranking),5999,0.1388,43206.7644

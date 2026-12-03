@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshmi · Trading Terminal</title>
+<link rel="icon" type="image/png" href="/static/brand/favicon.png">
+<link rel="stylesheet" href="/static/styles.css?v=22">
+<script src="/vendor/plotly.min.js"></script>
+<script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
+</head>
+<body class="broker">
+<header id="top">
+  <a class="brand" href="#/dashboard"><img class="logo" src="/static/brand/lakshmi.png" alt="Lakshmi logo"><div><div class="bname">Lakshmi</div><div class="bsub">NSE · paper terminal</div></div></a>
+  <nav id="nav">
+    <a href="#/dashboard" data-r="dashboard">Dashboard</a>
+    <a href="#/orders" data-r="orders">Orders</a>
+    <a href="#/positions" data-r="positions">Positions</a>
+    <a href="#/holdings" data-r="holdings">Holdings</a>
+    <a href="#/funds" data-r="funds">Funds</a>
+    <a href="#/charts" data-r="charts">Charts</a>
+    <a href="#/markets" data-r="markets">Markets</a>
+    <div class="dd"><button class="ddb" type="button">Analytics ▾</button><div class="ddm">
+      <a href="#/live" data-r="live">⚡ Live AI Signals</a>
+      <a href="#/ai" data-r="ai">✦ AI Intelligence</a>
+      <a href="#/overview" data-r="overview">◧ Strategy Overview</a>
+      <a href="#/portfolio" data-r="portfolio">◔ Portfolio Analytics</a>
+      <a href="#/paper" data-r="paper">▶ Paper Trading Replay</a>
+      <a href="#/lab" data-r="lab">⚗ Backtest Lab</a>
+      <a href="#/models" data-r="models">◈ Model Zoo</a>
+      <a href="#/execution" data-r="execution">⇄ Execution Analytics</a>
+      <a href="#/risk" data-r="risk">⛨ Risk Management</a>
+    </div></div>
+    <div class="dd"><button class="ddb" type="button">Control ▾</button><div class="ddm">
+      <a href="#/audit" data-r="audit">☰ Audit &amp; Compliance</a>
+      <a href="#/security" data-r="security">⚿ Security Center</a>
+      <a href="#/health" data-r="health">♥ System Health</a>
+    </div></div>
+  </nav>
+  <div class="top-right">
+    <div class="idx" id="idx" title="Equal-weight NIFTY 500 index computed from the data"><span class="muted small">NIFTY 500 EW</span> <b id="idx-v">–</b> <span id="idx-c"></span></div>
+    <span class="pill" id="engine-pill" title="Order entry status">●</span>
+    <span class="pill" id="appr-pill" hidden></span>
+    <button class="btn kill" id="kill-btn" hidden title="Emergency kill switch">■ KILL</button>
+    <div class="dd right" id="umenu"><button class="avatar" id="user-pill" type="button">?</button><div class="ddm">
+      <div class="um-head" id="um-head"></div>
+      <a href="#/security">Profile &amp; security</a>
+      <a href="#/funds">Funds</a>
+      <button type="button" id="lock-btn">Lock screen <span class="kbd">Alt+L</span></button>
+      <button type="button" id="logoutall-btn">Log out of all devices</button>
+      <button type="button" id="logout-btn">Sign out</button>
+      <div class="um-foot"><span class="clock" id="clock">--:--:-- IST</span> · <span id="cap-pill">₹10 L</span> · <span id="mode-pill">paper</span></div>
+    </div></div>
+  </div>
+</header>
+<div id="body">
+  <aside id="wl">
+    <div class="wl-search"><input type="text" id="wl-q" placeholder="Search e.g. infy, reliance  ( / )" autocomplete="off" maxlength="30"><div id="wl-res" hidden></div></div>
+    <div class="wl-tabs" id="wl-tabs"></div>
+    <div class="wl-head"><span id="wl-name"></span><span class="muted small" id="wl-count"></span></div>
+    <div class="wl-rows" id="wl-rows" tabindex="0"></div>
+    <div class="wl-foot muted small" id="wl-foot">Prices: historical NSE close</div>
+  </aside>
+  <main>
+    <div class="crumbbar"><span id="crumb">Dashboard</span><span class="muted small" id="asof-note"></span></div>
+    <div id="banner" hidden></div>
+    <section id="view"></section>
+  </main>
+</div>
+
+<aside id="ow" hidden>
+  <div class="ow-h" id="ow-h">
+    <div><div class="ow-sym" id="ow-sym">—</div><div class="ow-px"><span id="ow-ltp">–</span> <span id="ow-chg"></span> <span class="muted small">NSE</span></div></div>
+    <label class="ow-toggle" title="Switch Buy / Sell (Tab on keyboard)"><span>B</span><input type="checkbox" id="ow-side"><i></i><span>S</span></label>
+  </div>
+  <div class="ow-b">
+    <div class="seg" id="ow-prod"><button data-v="intraday" class="on" type="button">Intraday</button><button data-v="delivery" type="button">Delivery</button></div>
+    <div class="ow-grid">
+      <label>Qty<input type="number" id="ow-qty" min="1" step="1" value="1"></label>
+      <label>Price<input type="number" id="ow-price" min="0" step="0.05"></label>
+      <label>Trigger price<input type="number" id="ow-trig" min="0" step="0.05" disabled></label>
+    </div>
+    <div class="seg" id="ow-type"><button data-v="MARKET" class="on" type="button">Market</button><button data-v="LIMIT" type="button">Limit</button><button data-v="SL" type="button">SL</button><button data-v="SL-M" type="button">SL-M</button></div>
+    <div class="ow-row">
+      <div class="seg sm" id="ow-val"><button data-v="DAY" class="on" type="button">Day</button><button data-v="IOC" type="button">IOC</button></div>
+      <select id="ow-algo" title="Execution algorithm"><option value="MARKET">Direct</option><option value="TWAP">TWAP</option><option value="VWAP">VWAP</option></select>
+      <select id="ow-mode" title="Account"><option value="paper">Paper</option><option value="shadow">Shadow</option></select>
+    </div>
+    <label class="ow-sess">Session <select id="ow-day"></select></label>
+    <div class="ow-est" id="ow-est">–</div>
+  </div>
+  <div class="ow-f">
+    <div class="muted small" id="ow-avail"></div>
+    <div class="row"><button class="btn ghost" id="ow-cancel" type="button">Cancel</button><button class="btn" id="ow-go" type="button">Buy</button></div>
+  </div>
+</aside>
+
+<div id="lock" hidden><form class="login-card" id="lock-form">
+  <div class="brand"><img class="logo" src="/static/brand/lakshmi.png" alt="Lakshmi logo"><div><div class="bname">Screen locked</div><div class="bsub" id="lock-user"></div></div></div>
+  <label id="lock-lbl">PIN<input id="lock-in" type="password" inputmode="numeric" autocomplete="off" maxlength="256"></label>
+  <div id="lock-err" class="neg small"></div>
+  <button class="btn pri" type="submit">Unlock</button>
+  <button class="btn ghost" type="button" id="lock-out">Sign out instead</button>
+</form></div>
+
+<div id="login" hidden>
+  <form class="login-card" id="login-form" autocomplete="on">
+    <div class="brand"><img class="logo" src="/static/brand/lakshmi.png" alt="Lakshmi logo"><div><div class="bname">Lakshmi</div><div class="bsub">Sign in to the trading terminal</div></div></div>
+    <label>Username<input id="lu" name="username" autocomplete="username" required maxlength="64"></label>
+    <label>Password<input id="lp" name="password" type="password" autocomplete="current-password" required maxlength="256"></label>
+    <label id="lotp-wrap" hidden>Authenticator code<input id="lotp" inputmode="numeric" autocomplete="one-time-code" maxlength="8"></label>
+    <label id="lpin-wrap" hidden>6-digit PIN<input id="lpin" type="password" inputmode="numeric" autocomplete="off" maxlength="6"></label>
+    <div id="lerr" class="neg small"></div>
+    <button class="btn pri" type="submit">Sign in</button>
+    <div class="or"><span>or</span></div>
+    <a class="btn gbtn" id="gbtn" href="/api/auth/google/start"><svg viewBox="0 0 48 48" width="18" height="18"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Sign in with Google</a>
+    <div id="ghint" class="hint" hidden>Google sign-in is not set up yet: an admin adds the Google OAuth client in Security Center &rarr; Sign in with Google.</div>
+    <div class="hint">First run: the initial admin password is in <code>secrets/initial_admin.txt</code> inside the app's data folder (Mac: <code>~/AstraQuant</code>, Windows: <code>%LOCALAPPDATA%\AstraQuant</code>).</div>
+  </form>
+</div>
+<div id="modal" hidden><div class="modal-card"><h3 id="m-title"></h3><div id="m-body"></div><div class="row" style="justify-content:flex-end;margin-top:14px">
+  <button class="btn ghost" id="m-cancel">Cancel</button><button class="btn pri" id="m-ok">Confirm</button></div></div></div>
+<div id="toast"></div>
+<script src="/static/app.js?v=22"></script>
+<script src="/static/ops.js?v=22"></script>
+<script src="/static/broker.js?v=22"></script>
+<script src="/static/ai.js?v=22"></script>
+</body>
+</html>

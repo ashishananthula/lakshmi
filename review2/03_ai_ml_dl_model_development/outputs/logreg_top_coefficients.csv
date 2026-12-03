@@ -1,0 +1,16 @@
+,coefficient,group
+rk_yday,0.1477,Price & volatility
+rk_y_intra,-0.1465,Price & volatility
+rk_range,0.1392,Price & volatility
+clv,-0.0866,Price & volatility
+range_s,-0.0799,Price & volatility
+y_gap,-0.0734,Price & volatility
+dip,0.0616,Price & volatility
+sigma,-0.0565,Price & volatility
+o_optvol_rel,0.0545,Derivatives (F&O)
+o_fo,-0.0531,Derivatives (F&O)
+range,-0.0517,Price & volatility
+giveback,0.0479,Price & volatility
+o_callshare,0.0453,Derivatives (F&O)
+give_s,-0.0434,Price & volatility
+run5,0.0398,Price & volatility

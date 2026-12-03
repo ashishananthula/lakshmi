@@ -1,0 +1,10 @@
+stage,scope,median_us,p99_us,min_us,mean_us
+One stock · LightGBM,one,9.3,33.51,8.1,11.86
+One stock · LightGBM + MLP + LSTM,one,323.25,960.88,135.9,345.07
+Market · feature scaling,all,65.0,206.97,34.6,66.22
+Market · MLP (deep learning),all,134.9,473.18,77.4,147.6
+Market · LSTM (deep learning),all,652.95,2868.54,549.0,822.47
+Market · LightGBM (machine learning),all,1194.4,1837.19,581.9,1130.48
+RL position sizing (DQN),one,35.0,75.28,31.2,37.62
+Decision at the open: select + size + qty,all,22.45,108.34,13.5,39.67
+FULL PIPELINE: all models + select + size,all,5331.15,7040.23,2508.4,5078.99

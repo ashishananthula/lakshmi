@@ -1,0 +1,12 @@
+{
+ "alloc_ai": 0.5,
+ "capital": 1000000,
+ "start": "2023-01-02",
+ "end": "2026-10-29",
+ "runtime_sec": 2.6210100650787354,
+ "hybrid_weights": {
+  "LightGBM": 0.5,
+  "MLP": 0.25,
+  "LSTM": 0.25
+ }
+}

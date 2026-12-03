@@ -1,0 +1,63 @@
+n,feature,group,price_feature,definition,missing_pct,mean,std,p01,p99
+1,peak,Price & volatility,True,ln(H1 / C2): how far yesterday's high rose above the close before it,0.0,0.0174,0.02253,-0.0181,0.09991
+2,yday,Price & volatility,True,ln(C1 / C2): yesterday's close-to-close return,0.0,-0.00042,0.02803,-0.06595,0.07571
+3,giveback,Price & volatility,True,ln(H1 / C1): how much of yesterday's high was given back by the close,0.0,0.01781,0.01713,0.0,0.07331
+4,clv,Price & volatility,True,"(C1 - L1) / (H1 - L1): where yesterday closed inside its range (0 = low, 1 = high)",0.03,0.4815,0.31394,0.0,1.0
+5,range,Price & volatility,True,ln(H1 / L1): yesterday's high-low range,0.0,0.03481,0.02212,0.01042,0.12161
+6,y_gap,Price & volatility,True,ln(O1 / C2): yesterday's opening jump versus the close before,0.0,0.00036,0.01021,-0.02851,0.02817
+7,y_intra,Price & volatility,True,ln(C1 / O1): yesterday's open-to-close move,0.0,-0.00078,0.02612,-0.06354,0.07113
+8,dip,Price & volatility,True,ln(L1 / C2): yesterday's low versus the close before,0.0,-0.01741,0.02105,-0.08473,0.01319
+9,r2,Price & volatility,True,ln(C2 / C3): return two days ago,0.0,-0.00146,0.02612,-0.06236,0.07079
+10,run5,Price & volatility,True,ln(C2 / C7): 5-day run-up ending two days ago,0.0,-0.01179,0.05255,-0.14388,0.1379
+11,peak2d,Price & volatility,True,"ln(max(H1, H2) / C3): two-day peak versus three days ago",0.0,0.02401,0.02912,-0.01378,0.13697
+12,hi20,Price & volatility,True,ln(H1 / max(H over days 2..21)): distance from the 20-day high,0.0,-0.07158,0.06647,-0.28112,0.04263
+13,sigma,Price & volatility,True,daily volatility estimate known the evening before,0.0,0.02078,0.00766,0.00952,0.04556
+14,peak_s,Price & volatility,True,peak / sigma (volatility-scaled),0.0,0.83766,0.94566,-0.81882,3.9364
+15,yday_s,Price & volatility,True,yday / sigma (volatility-scaled),0.0,-0.04239,1.22327,-2.79568,2.96229
+16,give_s,Price & volatility,True,giveback / sigma (volatility-scaled),0.0,0.88006,0.75944,0.0,3.2887
+17,range_s,Price & volatility,True,range / sigma (volatility-scaled),0.0,1.70087,0.83321,0.58145,4.56408
+18,rk_peak,Price & volatility,True,cross-sectional percentile rank of peak among stocks on the same day,0.0,0.52801,0.31098,0.00606,0.99596
+19,rk_yday,Price & volatility,True,cross-sectional percentile rank of yday among stocks on the same day,0.0,0.53377,0.30818,0.00606,0.99596
+20,rk_giveback,Price & volatility,True,cross-sectional percentile rank of giveback among stocks on the same day,0.0,0.48604,0.30226,0.01113,0.99596
+21,rk_range,Price & volatility,True,cross-sectional percentile rank of range among stocks on the same day,0.0,0.51776,0.31123,0.01012,0.996
+22,rk_sigma,Price & volatility,True,cross-sectional percentile rank of sigma among stocks on the same day,0.0,0.52641,0.2981,0.01215,0.99393
+23,rk_y_intra,Price & volatility,True,cross-sectional percentile rank of y_intra among stocks on the same day,0.0,0.5345,0.30407,0.00606,0.99596
+24,rk_clv,Price & volatility,True,cross-sectional percentile rank of clv among stocks on the same day,0.03,0.52581,0.29694,0.01313,0.99089
+25,f_mat_pre,Corporate filings,False,material announcements in the days before,0.0,0.22487,0.69601,0.0,4.0
+26,f_mat_day,Corporate filings,False,material announcements on the day,0.0,0.10018,0.48841,0.0,2.0
+27,f_mat_post,Corporate filings,False,material announcements after the previous close,0.0,0.19603,0.62746,0.0,3.0
+28,f_res_pre,Corporate filings,False,results filings before,0.0,0.01734,0.13053,0.0,1.0
+29,f_res_day,Corporate filings,False,results filing on the day,0.0,0.01034,0.10114,0.0,1.0
+30,f_res_post,Corporate filings,False,results filing after the previous close,0.0,0.014,0.11751,0.0,1.0
+31,f_sent_all,Corporate filings,False,tone of all recent filings,0.0,0.05391,0.4452,-1.41421,1.73205
+32,f_order_any,Corporate filings,False,order-win announcement flag,0.0,0.00633,0.07934,0.0,0.0
+33,f_query_any,Corporate filings,False,exchange query / clarification flag,0.0,0.008,0.0891,0.0,0.0
+34,f_neg_any,Corporate filings,False,negative-tagged filing flag,0.0,0.02117,0.14396,0.0,1.0
+35,f_pos_any,Corporate filings,False,positive-tagged filing flag,0.0,0.11319,0.31685,0.0,1.0
+36,f_mat_5d,Corporate filings,False,material filings in last 5 days,0.0,1.33056,1.71695,0.0,7.0
+37,f_days_since_res,Corporate filings,False,days since last results filing,0.0,39.93916,17.18641,0.0,70.0
+38,e_days_to_res,Results calendar,False,trading days to next scheduled results,0.0,25.33339,9.32228,0.0,30.0
+39,e_res_today,Results calendar,False,results scheduled today flag,0.0,0.01684,0.12867,0.0,1.0
+40,e_days_since_res,Results calendar,False,trading days since last results,0.0,56.61144,19.66759,1.0,70.0
+41,q_profit_yoy,Fundamentals,False,net profit growth year on year (latest results),7.32,0.42566,0.85384,-2.24832,3.0
+42,q_rev_yoy,Fundamentals,False,revenue growth year on year,7.32,0.26987,0.35383,-0.45048,1.82001
+43,q_loss,Fundamentals,False,loss-making flag (latest results),2.4,0.06541,0.24728,0.0,1.0
+44,q_age,Fundamentals,False,age of latest results data (days),2.4,60.27254,23.34665,0.5979,94.65679
+45,d_per,Delivery & volume,False,delivery percentage yesterday,0.0,47.17821,14.76093,8.78147,75.21911
+46,d_per_dev,Delivery & volume,False,delivery % minus its 20-day average,0.0,-1.53565,10.27129,-32.79404,21.57599
+47,d_qty_rel,Delivery & volume,False,delivered quantity vs 20-day average,0.15,0.07145,0.65117,-1.33229,2.09178
+48,d_vol_rel,Delivery & volume,False,traded volume vs 20-day average,0.0,0.11381,0.70547,-1.19246,2.62915
+49,d_trd_rel,Delivery & volume,False,number of trades vs 20-day average,0.0,0.11994,0.55771,-0.88766,2.04765
+50,d_tsize_rel,Delivery & volume,False,average trade size vs 20-day average,0.0,0.00217,0.33594,-0.72248,1.01511
+51,o_fo,Derivatives (F&O),False,stock has F&O contracts flag,0.0,0.75463,0.43034,0.0,1.0
+52,o_oi_chg,Derivatives (F&O),False,futures open-interest change,24.62,0.00635,0.04264,-0.08709,0.1277
+53,o_oi_rel,Derivatives (F&O),False,open interest vs 20-day average,24.64,0.00927,0.12611,-0.23375,0.36003
+54,o_fvol_rel,Derivatives (F&O),False,futures volume vs average,24.64,-0.06614,0.89967,-1.72959,1.95125
+55,o_pcr,Derivatives (F&O),False,put-call ratio (options open interest),24.54,0.69766,0.1751,0.36327,1.18852
+56,o_optvol_rel,Derivatives (F&O),False,option volume vs average,24.72,-0.02446,0.77891,-2.2711,2.14741
+57,o_callshare,Derivatives (F&O),False,call share of option volume,24.62,0.63701,0.07808,0.43829,0.80753
+58,o_basis,Derivatives (F&O),False,futures basis vs spot,24.54,0.00104,0.00508,-0.01732,0.0113
+59,b_any,Bulk & block deals,False,bulk / block deal in recent days flag,0.0,0.00733,0.08533,0.0,0.0
+60,b_n,Bulk & block deals,False,number of recent deals,0.0,0.02417,0.35302,0.0,0.0
+61,b_block,Bulk & block deals,False,block deal flag,0.0,0.00217,0.0465,0.0,0.0
+62,b_net_sign,Bulk & block deals,False,net buy (+) or sell (-) direction of recent deals,0.0,-0.00217,0.07414,0.0,0.0

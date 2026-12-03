@@ -1,0 +1,33 @@
+00:41:38 universe: 50 of 50 NIFTY 50 symbols loaded (missing: [])
+00:41:40 fold 2023-01-01 done  train=12,642 test=12,093
+00:41:42 fold 2024-01-01 done  train=24,783 test=12,300
+00:41:45 fold 2025-01-01 done  train=37,033 test=12,400
+00:41:47 fold 2026-01-01 done  train=49,383 test=10,200
+                    days  total_return    cagr  ann_vol  sharpe  max_drawdown  calmar  net_profit_rs  trades  trades_per_day  win_rate  profit_factor  avg_net_bps  avg_gross_bps  positions_per_day
+intraday_momentum  943.0       -0.4193 -0.1352   0.0298 -4.8650        0.4262 -0.3172   -419313.6311   943.0             1.0    0.3362         0.4298      -5.7448         0.2552                1.0
+ts_ml              943.0       -0.1533 -0.0435   0.0758 -0.5487        0.2719 -0.1600   -153345.5241   943.0             1.0    0.4761         0.9042      -1.6512         4.3488               37.0
+cs_ml              943.0       -0.2976 -0.0901   0.0743 -1.2337        0.3777 -0.2385   -297605.6487   943.0             1.0    0.4380         0.8034      -3.6363         2.3637               10.0
+cs_ml_regime       943.0       -0.2646 -0.0789   0.0699 -1.1392        0.3451 -0.2285   -264618.4930   943.0             1.0    0.4380         0.8110      -3.1622         2.8378               10.0
+cs_ml_full         943.0       -0.3487 -0.1083   0.0910 -1.2129        0.4342 -0.2493   -348696.5229     NaN             NaN       NaN            NaN          NaN            NaN                NaN
+buy_and_hold       943.0        0.7623  0.1635   0.1311  1.2206        0.1678  0.9743    762266.1322     NaN             NaN       NaN            NaN          NaN            NaN                NaN
+                 days  total_return    cagr  ann_vol  sharpe  max_drawdown  calmar  net_profit_rs
+0bps_per_side   943.0        0.2032  0.0507   0.0699  0.7422        0.1033  0.4906    203201.6266
+2bps_per_side   943.0       -0.1334 -0.0375   0.0699 -0.5125        0.2505 -0.1499   -133435.0212
+3bps_per_side   943.0       -0.2646 -0.0789   0.0699 -1.1392        0.3451 -0.2285   -264618.4930
+5bps_per_side   943.0       -0.4705 -0.1562   0.0700 -2.3906        0.5218 -0.2994   -470463.0877
+10bps_per_side  943.0       -0.7671 -0.3226   0.0703 -5.4979        0.7863 -0.4102   -767124.5018
+{
+ "direction_accuracy": 0.502840848637031,
+ "precision": 0.4863872403560831,
+ "recall": 0.5794776614079279,
+ "f1": 0.5288672891165379,
+ "mean_rank_IC": 0.012595862118106347,
+ "IC_t_stat": 2.340880033710869,
+ "cs_avg_gross_spread_bps_per_day": 2.363685937695386
+} {
+ "single_us_median": 60.1,
+ "single_us_p99": 174.002,
+ "throughput_rows_per_sec": 184854.60820542686,
+ "training_sec_total": 5.01112699508667
+}
+00:41:48 done in 39s

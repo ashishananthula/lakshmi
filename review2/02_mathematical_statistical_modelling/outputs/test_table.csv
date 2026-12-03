@@ -1,0 +1,12 @@
+Area,Test,Result,Conclusion
+Stationarity,ADF + KPSS on log price (index),"ADF p=0.74, KPSS p=0.010",Non-stationary
+Stationarity,ADF + KPSS on log returns (index),"ADF p=0.0e+00, KPSS p=0.10",Stationary
+Stationarity,Stocks with stationary returns,93.8% of 450,"Model returns, not prices"
+Distribution,Jarque-Bera (index),"JB=1130, p=4.5e-246",Not normal
+Distribution,Excess kurtosis / skew (index),4.19 / -1.04,Fat tails
+Distribution,Stocks rejecting normality,100.0%,Use Student-t / ranks
+Volatility,"ARCH-LM (index, 10 lags)",p=2.4e-12,Volatility clusters
+Volatility,"GARCH(1,1) persistence α+β (index)",0.949 (half-life 13 d),Shocks persist
+Volatility,Stocks with ARCH effects,76.9%,Vol-targeting justified
+Predictability,Ljung-Box on returns (index),p=0.032,Weak linear memory
+Predictability,Hurst exponent (index),0.58,≈0.5 random-walk-like

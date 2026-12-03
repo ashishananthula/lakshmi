@@ -1,0 +1,6 @@
+signal,count
+ADD,180
+BUY,420
+HOLD,520
+REDUCE,200
+SELL,400

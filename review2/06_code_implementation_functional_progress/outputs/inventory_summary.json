@@ -1,0 +1,19 @@
+{
+  "files": 79,
+  "total_lines": 14487,
+  "code_lines": 12348,
+  "python_files": 68,
+  "functions": 1852,
+  "classes": 41,
+  "api_endpoints": 110,
+  "endpoints_by_method": {
+    "GET": 64,
+    "POST": 38,
+    "PUT": 3,
+    "DELETE": 3,
+    "WEBSOCKET": 1,
+    "PATCH": 1
+  },
+  "test_cases": 53,
+  "web_pages": 20
+}

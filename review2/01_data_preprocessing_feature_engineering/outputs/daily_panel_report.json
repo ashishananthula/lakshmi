@@ -1,0 +1,16 @@
+{
+  "stocks": 495,
+  "raw_days": 1241,
+  "first": "2021-10-29",
+  "last": "2026-10-29",
+  "cells": 614295,
+  "missing_cells_pct": 9.98,
+  "median_stocks_per_day": 441.0,
+  "stray_sessions": [
+    "2022-08-13"
+  ],
+  "stray_rule": "a date is dropped when fewer than 50% of the median number of stocks have a bar",
+  "days_after_cleaning": 1240,
+  "extreme_jumps_gt_50pct": 0,
+  "note": "Missing cells are mostly stocks that listed or joined the index after Oct 2021 (not errors)."
+}

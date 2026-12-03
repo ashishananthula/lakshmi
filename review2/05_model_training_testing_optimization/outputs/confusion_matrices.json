@@ -1,0 +1,38 @@
+{
+  "LogReg": {
+    "true_neg": 37644,
+    "false_pos": 52876,
+    "false_neg": 34749,
+    "true_pos": 62829
+  },
+  "RandomForest": {
+    "true_neg": 34035,
+    "false_pos": 56485,
+    "false_neg": 30593,
+    "true_pos": 66985
+  },
+  "XGBoost": {
+    "true_neg": 35049,
+    "false_pos": 55471,
+    "false_neg": 31870,
+    "true_pos": 65708
+  },
+  "LightGBM": {
+    "true_neg": 39517,
+    "false_pos": 51003,
+    "false_neg": 37619,
+    "true_pos": 59959
+  },
+  "MLP": {
+    "true_neg": 38332,
+    "false_pos": 52188,
+    "false_neg": 35092,
+    "true_pos": 62486
+  },
+  "LSTM": {
+    "true_neg": 40550,
+    "false_pos": 49970,
+    "false_neg": 37827,
+    "true_pos": 59751
+  }
+}

@@ -1,0 +1,5 @@
+stage,before_us,after_median_us,after_p99_us,speed_up_x
+Single stock: LightGBM,157,23.7,116.2,6.6
+Single stock: LightGBM + MLP + LSTM,1174,802.3,3109.1,1.5
+DQN position sizing,5010,20.8,49.6,240.9
+Full universe: all models + selection + sizing,87900,7461.0,47028.0,11.8

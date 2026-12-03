@@ -1,0 +1,25 @@
+48 month-ends with features, 470 stocks, rows 16,740
+                      days  total_return    cagr  ann_vol  sharpe  max_drawdown  calmar  net_profit_rs
+ml                   702.0        0.2356  0.0789   0.2497  0.4304        0.2633  0.2997    235602.0164
+momentum             702.0        0.4953  0.1554   0.2549  0.6953        0.2963  0.5245    495311.3340
+ensemble             702.0        0.1965  0.0665   0.2516  0.3831        0.2893  0.2300    196503.6795
+nifty500_ew_buyhold  702.0        0.4534  0.1436   0.1813  0.8317        0.2127  0.6753    453400.4465
+        ml  momentum  ensemble  nifty500_ew_buyhold
+date                                               
+2024  27.0      39.6      29.3                 36.5
+2025   2.9      -5.5      -4.0                  6.7
+2026  -5.4      13.4      -3.6                 -0.1
+mean rank IC -0.0207 t -1.01
+feature importance:
+ liq         0.103
+mom3_1      0.102
+mom6_1      0.099
+maxret1m    0.098
+rev1m       0.097
+hi52        0.095
+beta1y      0.095
+vol3m       0.094
+vol1y       0.082
+mom12_1     0.076
+rs_mkt      0.060
+test from 2023-12-29, done in 9s

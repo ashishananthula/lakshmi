@@ -1,0 +1,9 @@
+stage,before_us,after_us_median,after_us_p99,how
+Auction critical path (gap filter + top 8 + DQN sizing + order qty),n/a,39.9,64.1,argsort/argpartition + NumPy DQN; model scores precomputed pre-market
+Single stock: LightGBM,157,16.8,27.8,trees flattened to arrays + numba-compiled traversal (serial)
+Single stock: LightGBM + MLP + LSTM,1174,102.0,476.9,numba trees + NumPy MLP/LSTM with trained weights
+DQN position sizing,5010,21.3,44.9,NumPy forward pass (was pandas + torch)
+Universe (200 stocks): LightGBM,3610,1182.4,1741.8,numba parallel over stocks (16 cores)
+Universe (200 stocks): MLP incl. scaling,61400,179.6,633.2,precomputed median/mean/scale vectors + NumPy (was sklearn imputer/scaler + torch)
+Universe (200 stocks): LSTM,7630,628.2,1858.5,NumPy LSTM cell with trained weights (was torch)
+Universe (200 stocks): full path all models + selection + sizing,87900,5495.7,7637.0,= about 27 us per stock (was 440 us per stock)

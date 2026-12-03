@@ -1,0 +1,10 @@
+stage,median_us,p99_us,scope
+LightGBM (numba),3103.6,28451.9,full daily universe
+Standardize,189.2,852.7,full daily universe
+MLP (NumPy),334.8,1031.7,full daily universe
+LSTM (NumPy),2035.3,4453.5,full daily universe
+DQN sizing (NumPy),20.8,49.6,full daily universe
+Decision at the open (select + size + order qty),41.3,323.8,full daily universe
+Full universe: all models + selection + sizing,7461.0,47028.0,full daily universe
+Single stock: LightGBM,23.7,116.2,one stock
+Single stock: all 3 models,802.3,3109.1,one stock

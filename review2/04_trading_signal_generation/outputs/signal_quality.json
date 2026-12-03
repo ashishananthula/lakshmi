@@ -1,0 +1,32 @@
+{
+  "by_signal": {
+    "HOLD": {
+      "signals": 667,
+      "avg_net_return_pct": 0.243,
+      "share_positive_pct": 55.922
+    },
+    "TRADE": {
+      "signals": 233,
+      "avg_net_return_pct": 0.191,
+      "share_positive_pct": 57.94
+    },
+    "ALL STOCKS (universe average)": {
+      "signals": 5999,
+      "avg_net_return_pct": 0.13,
+      "share_positive_pct": 51.992
+    }
+  },
+  "trade_by_confidence": {
+    "lower confidence": {
+      "count": 120,
+      "mean": 0.11
+    },
+    "higher confidence": {
+      "count": 113,
+      "mean": 0.278
+    }
+  },
+  "days": 30,
+  "avg_daily_sleeve_return_pct": 0.255,
+  "note": "Unseen 2026 days. Returns are after costs. 30 days is a small sample - see folder 5 for 2023-2026."
+}

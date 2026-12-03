@@ -1,0 +1,29 @@
+10:05:54 universe rows 139,191, days 698, features 62 (+ LSTM seq 5x24), label base rate 0.518
+10:05:54 --- fold test 2026: train 20240101..20251231 (98,441 rows), test 40,750 rows
+10:06:22 fold 2026 trained. cumulative train sec: LogReg 1, RandomForest 7, XGBoost 5, LightGBM 3, MLP 5, LSTM 5
+10:06:34 training DQN exposure agent ...
+         model  accuracy  precision  recall    f1  roc_auc  pick_win_rate  avg_pick_net_pct  profit_factor    trades  cagr_pct  ann_vol_pct  sharpe  max_dd_pct  win_days_pct  end_of_10k  train_sec  latency_us_median  latency_us_p99  throughput_rows_s
+        LogReg     0.528      0.534   0.644 0.584    0.536         56.837             0.234          1.276 1,543.000    71.426       18.761   2.969       8.931        53.695  15,470.021      0.821          1,071.400       3,647.868        160,913.991
+  RandomForest     0.534      0.536   0.684 0.601    0.543         59.793             0.350          1.439 1,547.000   126.710       18.603   4.499       5.085        57.635  19,398.258      7.370         42,135.300      66,792.225          5,214.716
+       XGBoost     0.531      0.536   0.653 0.589    0.540         59.115             0.381          1.519 1,536.000   142.942       16.538   5.458       2.850        57.711  20,515.125      5.033          6,631.800       9,758.755         22,140.303
+      LightGBM     0.518      0.527   0.593 0.558    0.521         56.649             0.348          1.414 1,534.000   123.249       19.824   4.155       5.217        55.941  19,158.148      3.382            197.750         557.522         70,316.071
+    ModelD_HGB     0.517      0.544   0.372 0.442    0.533         59.871             0.464          1.539 1,545.000   195.423       20.842   5.311       5.309        60.591  24,034.545      0.000                NaN             NaN                NaN
+           MLP     0.532      0.536   0.652 0.589    0.540         58.138             0.363          1.392 1,536.000   131.461       20.715   4.160       7.594        57.711  19,726.668      4.951            186.050         368.336        244,110.826
+          LSTM     0.530      0.539   0.593 0.564    0.539         57.531             0.323          1.363 1,547.000   111.945       19.710   3.914       7.570        55.665  18,368.982      4.606            825.250       1,635.867         57,106.961
+      Ensemble     0.522      0.536   0.517 0.526    0.528         57.355             0.333          1.396 1,550.000   117.757       19.157   4.163       6.325        56.931  18,775.691     26.163                NaN             NaN                NaN
+ModelD_v6_full       NaN        NaN     NaN   NaN      NaN            NaN               NaN            NaN       NaN   278.040       23.628   5.760       7.039        65.517  29,344.730        NaN                NaN             NaN                NaN
+year            2026
+model               
+Ensemble      87.800
+LSTM          83.700
+LightGBM      91.600
+LogReg        54.700
+MLP           97.300
+ModelD_HGB   140.300
+RandomForest  94.000
+XGBoost      105.200
+                                 model  cagr_pct  ann_vol_pct  sharpe  max_dd_pct  win_days_pct  end_of_10k  avg_exposure
+             Ensemble always 1x (test)   144.967       20.092   4.566       6.325        57.317  13,384.871           NaN
+             DQN exposure agent (test)    98.449       17.522   4.003       6.072        55.556  12,498.378         0.854
+Regime rule: 0.5x in bad regime (test)    74.130       15.240   3.718       3.203        57.317  11,977.869           NaN
+10:06:47 done

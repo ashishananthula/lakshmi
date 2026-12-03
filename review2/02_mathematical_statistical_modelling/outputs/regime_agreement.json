@@ -1,0 +1,10 @@
+{
+  "agreement_share": {
+    "jump_model_vs_hmm": 0.709,
+    "jump_model_vs_ma200": 0.762,
+    "hmm_vs_ma200": 0.584
+  },
+  "train_end": "2023-01-01",
+  "oos_days": 948,
+  "note": "1 = stressed (high-volatility / falling) regime. Fitted before 2023, filtered causally afterwards."
+}

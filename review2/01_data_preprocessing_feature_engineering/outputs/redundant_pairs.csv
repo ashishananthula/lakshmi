@@ -1,0 +1,4 @@
+feature_a,feature_b,correlation
+yday,y_intra,0.931
+yday,yday_s,0.938
+rk_yday,rk_y_intra,0.924

@@ -1,0 +1,9 @@
+{
+  "signal": "TRADE | HOLD (AI sleeve)  or  BUY | SELL | HOLD | REDUCE | ADD (momentum sleeve)",
+  "model": "hybrid of LightGBM + MLP + LSTM; size from DQN",
+  "confidence": "1 - std of the three model ranks / 0.5",
+  "regime": "normal | stressed (Jump Model)",
+  "explanation": "top TreeSHAP features (platform: /api/inst/ai/explain)",
+  "risk": "independent risk check: approve / resize / reject with reason (platform risk engine)",
+  "timestamp_and_version": "decision time + model file versions"
+}

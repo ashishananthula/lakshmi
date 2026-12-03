@@ -1,0 +1,91 @@
+{
+  "LightGBM": {
+    "family": "ML \u00b7 gradient boosting (leaf-wise)",
+    "file": "lightgbm.txt",
+    "sha256_16": "75020b669f677c09",
+    "objective": "regression",
+    "trees": 400,
+    "total_leaves": 12400,
+    "max_leaves_per_tree": 31,
+    "features": 62,
+    "params": "lr 0.03, num_leaves 31, min_data_in_leaf 500, feature_fraction 0.8, bagging 0.8, lambda_l2 5, 400 rounds",
+    "target": "net return after costs (regression)",
+    "train_seconds_all_folds": 14.4
+  },
+  "XGBoost": {
+    "family": "ML \u00b7 gradient boosting (depth-wise)",
+    "file": "xgboost.json",
+    "sha256_16": "c307ba00de1864fd",
+    "trees": 400,
+    "features": 62,
+    "params": "400 trees, max_depth 5, lr 0.04, subsample 0.8, colsample 0.8, min_child_weight 50, hist",
+    "target": "profitable after costs (binary)",
+    "train_seconds_all_folds": 23.3
+  },
+  "RandomForest": {
+    "family": "ML \u00b7 bagging",
+    "file": "random_forest.joblib",
+    "sha256_16": "22d6f63ac38800a7",
+    "trees": 200,
+    "total_nodes": 42556,
+    "params": "200 trees, max_depth 10, min_samples_leaf 200, max_samples 0.25, max_features 0.3",
+    "target": "profitable after costs (binary)",
+    "train_seconds_all_folds": 41.0
+  },
+  "LogReg": {
+    "family": "ML \u00b7 linear baseline",
+    "file": "logreg.joblib",
+    "sha256_16": "1a45ace4569dae70",
+    "parameters": 63,
+    "params": "median imputer -> standard scaler -> L2 logistic, C = 0.05",
+    "target": "profitable after costs (binary)",
+    "train_seconds_all_folds": 3.9
+  },
+  "MLP": {
+    "family": "DL \u00b7 feed-forward network (PyTorch)",
+    "file": "mlp.pt",
+    "sha256_16": "0fa467ea7e64d5ce",
+    "layers": "62 -> 128 -> 64 -> 1",
+    "parameters": 16385,
+    "params": "ReLU, dropout 0.2, Adam lr 1e-3, weight decay 1e-5, batch 2048, 8 epochs",
+    "target": "net return after costs (MSE)",
+    "train_seconds_all_folds": 24.9
+  },
+  "LSTM": {
+    "family": "DL \u00b7 recurrent network (PyTorch)",
+    "file": "lstm.pt",
+    "sha256_16": "90a60130279f432c",
+    "sequence_input": "5 days x 24 price features",
+    "static_input": 38,
+    "hidden": 32,
+    "head": "concat(h_T, static) -> 64 -> 1",
+    "parameters": 12033,
+    "params": "dropout 0.2, Adam lr 1e-3, batch 2048, 6 epochs",
+    "target": "net return after costs (MSE)",
+    "train_seconds_all_folds": 33.1
+  },
+  "DQN": {
+    "family": "RL \u00b7 deep Q-network (PyTorch)",
+    "file": "dqn_kelly_sizer.pt",
+    "sha256_16": "bb8c849807aefc6c",
+    "state": [
+      "m_gap",
+      "m_disp",
+      "m_sig",
+      "r1",
+      "r5",
+      "v20",
+      "regime"
+    ],
+    "actions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "network": "7 -> 32 -> 4",
+    "parameters": 388,
+    "params": "gamma 0.9, Adam lr 1e-3, 60 epochs, Kelly log-growth reward ln(1 + a*R)",
+    "target": "exposure 25/50/75/100% of capital"
+  }
+}

@@ -1,0 +1,124 @@
+{
+ "environment": {
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1340P",
+  "cores": 12,
+  "threads": 16,
+  "ram_gb": 15.6,
+  "os": "Windows 11 (build 10.0.26200)",
+  "python": "3.11.0",
+  "numpy": "2.4.6"
+ },
+ "reps": 1000,
+ "warmup": 200,
+ "day": "2026-10-29",
+ "load_seconds": 2.88,
+ "fast_build_seconds": 0.85,
+ "model_size_mb": 1.354,
+ "stages": [
+  {
+   "stage": "One stock \u00b7 LightGBM",
+   "scope": "one",
+   "median_us": 9.3,
+   "p99_us": 33.51299999999999,
+   "min_us": 8.1,
+   "mean_us": 11.858
+  },
+  {
+   "stage": "One stock \u00b7 LightGBM + MLP + LSTM",
+   "scope": "one",
+   "median_us": 323.25,
+   "p99_us": 960.8849999999996,
+   "min_us": 135.9,
+   "mean_us": 345.0727
+  },
+  {
+   "stage": "Market \u00b7 feature scaling",
+   "scope": "all",
+   "median_us": 65.0,
+   "p99_us": 206.97199999999995,
+   "min_us": 34.6,
+   "mean_us": 66.21839999999999
+  },
+  {
+   "stage": "Market \u00b7 MLP (deep learning)",
+   "scope": "all",
+   "median_us": 134.9,
+   "p99_us": 473.18499999999983,
+   "min_us": 77.4,
+   "mean_us": 147.5974
+  },
+  {
+   "stage": "Market \u00b7 LSTM (deep learning)",
+   "scope": "all",
+   "median_us": 652.95,
+   "p99_us": 2868.5419999999986,
+   "min_us": 549.0,
+   "mean_us": 822.4745
+  },
+  {
+   "stage": "Market \u00b7 LightGBM (machine learning)",
+   "scope": "all",
+   "median_us": 1194.4,
+   "p99_us": 1837.1889999999999,
+   "min_us": 581.9,
+   "mean_us": 1130.4819
+  },
+  {
+   "stage": "RL position sizing (DQN)",
+   "scope": "one",
+   "median_us": 35.0,
+   "p99_us": 75.28299999999993,
+   "min_us": 31.2,
+   "mean_us": 37.6207
+  },
+  {
+   "stage": "Decision at the open: select + size + qty",
+   "scope": "all",
+   "median_us": 22.45,
+   "p99_us": 108.33699999999996,
+   "min_us": 13.5,
+   "mean_us": 39.674
+  },
+  {
+   "stage": "FULL PIPELINE: all models + select + size",
+   "scope": "all",
+   "median_us": 5331.15,
+   "p99_us": 7040.227,
+   "min_us": 2508.4,
+   "mean_us": 5078.9881000000005
+  }
+ ],
+ "original_vs_optimised": {
+  "median_original_ms": 30.06355000070471,
+  "median_optimised_ms": 6.214075,
+  "speed_up": 4.837976690127607,
+  "identical_days": "30/30"
+ },
+ "throughput": [
+  {
+   "model": "LightGBM",
+   "rows": 5999,
+   "seconds": 0.020530100000542006,
+   "predictions_per_sec": 292205.10371803463
+  },
+  {
+   "model": "MLP",
+   "rows": 5999,
+   "seconds": 0.007154099999752361,
+   "predictions_per_sec": 838540.1378520925
+  },
+  {
+   "model": "LSTM",
+   "rows": 5999,
+   "seconds": 0.049303399997370434,
+   "predictions_per_sec": 121675.17859457873
+  },
+  {
+   "model": "Hybrid score (all three + ranking)",
+   "rows": 5999,
+   "seconds": 0.1388439999991533,
+   "predictions_per_sec": 43206.764426526046
+  }
+ ],
+ "run_at": "2026-11-14 05:43:42"
+}

@@ -1,0 +1,14 @@
+===== 1-MINUTE FILE: 360ONE_1_2021-10-29_to_2026-10-29.csv.gz
+symbol,timestamp_ist,open,high,low,close,volume,resolution,data_type
+NSE:360ONE-EQ,2021-10-29T09:15:00+05:30,412.36,412.36,400.95,407.29,2172,1,historical OHLCV candle; not order-book depth
+NSE:360ONE-EQ,2021-10-29T09:16:00+05:30,407.29,408.88,405.0,408.81,3572,1,historical OHLCV candle; not order-book depth
+NSE:360ONE-EQ,2021-10-29T09:17:00+05:30,407.75,407.75,405.81,405.81,576,1,historical OHLCV candle; not order-book depth
+
+===== DAILY FILE: 360ONE_1D_2021-10-29_to_2026-10-29.csv.gz
+symbol,timestamp_ist,open,high,low,close,volume,resolution,data_type
+NSE:360ONE-EQ,2021-10-29T05:30:00+05:30,412.36,412.36,397.53,407.48,118100,1D,historical OHLCV candle; not order-book depth
+NSE:360ONE-EQ,2021-11-01T05:30:00+05:30,411.25,419.13,396.5,398.26,107016,1D,historical OHLCV candle; not order-book depth
+NSE:360ONE-EQ,2021-11-02T05:30:00+05:30,403.25,407.0,392.0,394.01,156588,1D,historical OHLCV candle; not order-book depth
+
+Notes: timestamps carry the +05:30 (IST) offset. Daily candles are stamped 05:30 IST (= 00:00 UTC), so the
+parser keeps only the calendar date for daily bars. 'data_type' confirms these are OHLCV candles, not depth.

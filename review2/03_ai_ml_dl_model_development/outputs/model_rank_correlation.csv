@@ -1,0 +1,4 @@
+,mean_daily_rank_correlation
+LightGBM vs MLP,0.593
+LightGBM vs LSTM,0.522
+MLP vs LSTM,0.768

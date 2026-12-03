@@ -1,0 +1,5 @@
+resolution,files,size_mb,example
+1-minute,495,2548.2,360ONE_1_2021-10-29_to_2026-10-29.csv.gz
+daily,495,10.8,360ONE_1D_2021-10-29_to_2026-10-29.csv.gz
+weekly,495,2.7,360ONE_1W_2021-10-29_to_2026-10-29.csv.gz
+monthly,495,0.7,360ONE_1M_2021-10-29_to_2026-10-29.csv.gz

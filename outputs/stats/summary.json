@@ -1,0 +1,198 @@
+{
+  "preprocessing": {
+    "raw_days": 1241,
+    "stray_days_removed": 1,
+    "stray_dates": [
+      "2022-08-13"
+    ],
+    "kept_days": 1240
+  },
+  "index": {
+    "level": {
+      "adf_stat": -1.032403,
+      "adf_p": 0.741263,
+      "kpss_stat": 5.425986,
+      "kpss_p": 0.01,
+      "stationary": false
+    },
+    "returns": {
+      "adf_stat": -32.954587,
+      "adf_p": 0.0,
+      "kpss_stat": 0.20048,
+      "kpss_p": 0.1,
+      "stationary": true
+    },
+    "dist": {
+      "n": 1239,
+      "mean_pct": 0.058721,
+      "std_pct": 1.106189,
+      "skew": -1.037165,
+      "excess_kurtosis": 4.19327,
+      "jb_stat": 1129.883386,
+      "jb_p": 0.0,
+      "t_df": 3.046899,
+      "tail_3sigma_pct": 1.372074,
+      "normal_3sigma_pct": 0.26998,
+      "var99_emp_pct": -3.294619,
+      "var99_normal_pct": -2.514658
+    },
+    "vol": {
+      "lb_ret_stat": 19.69822,
+      "lb_ret_p": 0.03224,
+      "lb_sq_stat": 106.867103,
+      "lb_sq_p": 0.0,
+      "arch_lm_stat": 76.487937,
+      "arch_lm_p": 0.0
+    },
+    "hurst": 0.581579,
+    "variance_ratio_5d": {
+      "vr": 1.112613,
+      "z": 1.809269,
+      "p": 0.070409
+    },
+    "garch": {
+      "omega": 0.135453,
+      "alpha": 0.283521,
+      "beta": 0.66567,
+      "nu": 3.890362,
+      "persistence": 0.94919,
+      "half_life_days": 13.292429,
+      "loglik": -1716.687755
+    }
+  },
+  "cross_section": {
+    "n_stocks": 450,
+    "pct_price_level_nonstationary": 99.777778,
+    "pct_level_adf_fails_to_reject": 95.777778,
+    "pct_returns_stationary": 93.777778,
+    "pct_returns_adf_reject": 100.0,
+    "pct_jb_reject_normality": 100.0,
+    "median_excess_kurtosis": 4.066056,
+    "median_skew": 0.240042,
+    "median_t_df": 3.986361,
+    "pct_arch_effects": 76.888889,
+    "pct_lb_sq_reject": 79.333333,
+    "pct_lb_returns_reject": 23.777778,
+    "median_garch_persistence": 0.920847,
+    "median_hurst": 0.561892,
+    "median_ann_vol_pct": 35.709804,
+    "n_errors": 0
+  },
+  "regimes": {
+    "below_200dma": {
+      "days": 380,
+      "ann_vol_pct": 22.611174,
+      "ann_ret_pct": 4.631928
+    },
+    "above_200dma": {
+      "days": 858,
+      "ann_vol_pct": 14.787557,
+      "ann_ret_pct": 18.946757
+    },
+    "levene_equal_variance_p": 0.0
+  },
+  "by_year": {
+    "2021": {
+      "ann_vol_pct": 19.400306,
+      "ann_ret_pct": 1.670263,
+      "kurt": 0.59388
+    },
+    "2022": {
+      "ann_vol_pct": 19.665309,
+      "ann_ret_pct": 5.93219,
+      "kurt": 3.189052
+    },
+    "2023": {
+      "ann_vol_pct": 12.251178,
+      "ann_ret_pct": 43.022017,
+      "kurt": 4.912408
+    },
+    "2024": {
+      "ann_vol_pct": 18.737263,
+      "ann_ret_pct": 24.907572,
+      "kurt": 8.332613
+    },
+    "2025": {
+      "ann_vol_pct": 17.740523,
+      "ann_ret_pct": 1.590124,
+      "kurt": 1.911582
+    },
+    "2026": {
+      "ann_vol_pct": 18.167641,
+      "ann_ret_pct": -4.366575,
+      "kurt": 1.135105
+    }
+  },
+  "intraday_1min": {
+    "n_stocks": 20,
+    "n_bars": 8046259,
+    "median_lag1_autocorr": -0.077916,
+    "median_excess_kurtosis": 30.493261,
+    "open30_vs_midday_vol_ratio": 2.355807,
+    "close30_vs_midday_vol_ratio": 1.491621,
+    "open30_abs_ret_bps": 13.355422,
+    "midday_abs_ret_bps": 5.66915
+  },
+  "platform_returns": {
+    "dist": {
+      "n": 943,
+      "mean_pct": 0.281781,
+      "std_pct": 0.785667,
+      "skew": 0.135382,
+      "excess_kurtosis": 3.143533,
+      "jb_stat": 391.152859,
+      "jb_p": 0.0,
+      "t_df": 1.572649,
+      "tail_3sigma_pct": 1.272534,
+      "normal_3sigma_pct": 0.26998,
+      "var99_emp_pct": -1.670977,
+      "var99_normal_pct": -1.545953
+    },
+    "vol": {
+      "lb_ret_stat": 12.179676,
+      "lb_ret_p": 0.273211,
+      "lb_sq_stat": 25.786179,
+      "lb_sq_p": 0.004039,
+      "arch_lm_stat": 26.551785,
+      "arch_lm_p": 0.003065
+    },
+    "stationarity": {
+      "adf_stat": -7.98653,
+      "adf_p": 0.0,
+      "kpss_stat": 0.143618,
+      "kpss_p": 0.1,
+      "stationary": true
+    }
+  },
+  "labels": {
+    "n": 237397,
+    "positive_share_pct": 51.739912,
+    "dist": {
+      "n": 237397,
+      "mean_pct": 0.060202,
+      "std_pct": 1.949217,
+      "skew": 0.643639,
+      "excess_kurtosis": 4.853711,
+      "jb_stat": 249421.140625,
+      "jb_p": 0.0,
+      "t_df": 5.890763,
+      "tail_3sigma_pct": 1.054352,
+      "normal_3sigma_pct": 0.26998,
+      "var99_emp_pct": -4.428596,
+      "var99_normal_pct": -4.474355
+    },
+    "by_year": {
+      "2022": 49299,
+      "2023": 48907,
+      "2024": 49049,
+      "2025": 49392,
+      "2026": 40750
+    }
+  },
+  "meta": {
+    "runtime_s": 328.6,
+    "start": "2021-10-29",
+    "end": "2026-10-29",
+    "note": "Universe = current NIFTY 500 list (survivorship bias). Split/bonus jumps (|log return| > 50%) removed per stock."
+  }
+}

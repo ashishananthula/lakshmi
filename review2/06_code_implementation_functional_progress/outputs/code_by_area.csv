@@ -1,0 +1,9 @@
+area,files,lines,code_lines,functions,description
+astraquant/inst,24,4689,3943,297,"Platform services (security, risk, execution, data quality, audit, AI ops)"
+pretest,13,2652,2303,68,Research + model training scripts
+web,6,1850,1776,1182,Web trading terminal (JS/HTML/CSS)
+review2,15,1507,1288,24,Review 2 evidence scripts
+server,2,1500,1117,148,FastAPI backend
+astraquant,11,801,673,59,"Core engine (data, features, regimes, strategies, live + fast inference)"
+.,4,755,666,11,Top-level runners
+tests,4,733,582,63,Automated tests (pytest)

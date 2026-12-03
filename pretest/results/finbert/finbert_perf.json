@@ -1,0 +1,6 @@
+{
+ "headlines": 44656,
+ "batch_throughput_per_sec": 27.081581523525898,
+ "single_latency_ms_median": 76.36504999754834,
+ "single_latency_ms_p99": 103.40014700115717
+}

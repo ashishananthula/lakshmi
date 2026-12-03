@@ -1,0 +1,16 @@
+﻿07:43:19 announcements kept: 133,899, unique texts 84,160
+python.exe : 
+At line:1 char:392
++ ... NG="utf-8"; & C:\Users\sreeu\venvs\astraquant\Scripts\python.exe finb ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 5/201 [00:00<00:03, 49.45it/s]
+Loading weights:   7%|▋         | 15/201 [00:00<00:02, 75.44it/s]
+Loading weights:  14%|█▍        | 29/201 [00:00<00:01, 101.01it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 566.31it/s]
+07:43:29   scored 0/84,160
+07:49:40   scored 6,400/84,160
+07:56:15   scored 12,800/84,160
