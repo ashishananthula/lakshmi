@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.claude
+.DS_Store
+AstraQuant_Report.pdf
+slides
+review2
+review3

@@ -210,6 +210,13 @@ def bootstrap_admin() -> bool:
     """Create the first Super Admin with a random password written to <data_dir>/secrets/initial_admin.txt."""
     if db.q1("SELECT COUNT(*) n FROM users")["n"]:
         return False
+    preset = os.environ.get("ASTRA_ADMIN_PASSWORD")      # hosted deploys: the operator sets the password, no file to read
+    if preset:
+        check_policy(preset)
+        db.x("INSERT INTO users(username,pw_hash,role,must_change_pw,created_at) VALUES(?,?,?,?,?)",
+             ("admin", hash_password(preset), "super_admin", 0, core.now_iso()))
+        audit.log("system", "user.bootstrap_admin", "user", "admin", {"note": "initial super admin created from ASTRA_ADMIN_PASSWORD"})
+        return True
     pw = secrets.token_urlsafe(12) + "aA1!"
     db.x("INSERT INTO users(username,pw_hash,role,must_change_pw,created_at) VALUES(?,?,?,?,?)",
          ("admin", hash_password(pw), "super_admin", 1, core.now_iso()))

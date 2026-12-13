@@ -1,3 +1,13 @@
+---
+title: Lakshmi
+emoji: 📈
+colorFrom: green
+colorTo: gray
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # AstraQuant X 2026 — Prep Notes
 
 24-hour Intelligent Trading & Applied AI Hackathon · KL University, Aziz Nagar
